@@ -7,7 +7,11 @@ One command turns them into a single self-contained page, [songbook.html](songbo
 
 ## Open it
 
-Open [songbook.html](songbook.html) in any browser.
+The book is live at https://nuthanchandra.github.io/spiritual-songs/ and the printout at https://nuthanchandra.github.io/spiritual-songs/songbook.pdf.
+Every push to `main` runs the tests, rebuilds the page and publishes it.
+The PDF is the committed one, so refresh it with `python3 build.py pdf` when the songs change.
+
+To use it without a connection, open [songbook.html](songbook.html) in any browser.
 It is one file with the fonts built in, so it works offline and can be sent to a phone as is.
 [songbook.pdf](songbook.pdf) is the same book as a 13 page A4 printout.
 
