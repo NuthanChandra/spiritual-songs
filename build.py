@@ -120,6 +120,7 @@ class Song:
     subtitle: str = ""
     key: str = ""
     capo: int = 0
+    csi_numbers: list[int] = field(default_factory=list)
     blocks: list[Block] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)  # "# Scan check" comments
@@ -267,6 +268,12 @@ def parse_song(source: str, text: str) -> Song:
             arg = (directive.group(2) or "").strip()
             if name in ("title", "subtitle", "key"):
                 setattr(song, name, arg)
+            elif name == "meta" and arg.startswith("csi "):
+                numbers = arg.split()[1:]
+                if all(n.isascii() and n.isdigit() and int(n) > 0 for n in numbers):
+                    song.csi_numbers.extend(int(n) for n in numbers)
+                else:
+                    warn(line_no, "CSI references must be positive song numbers")
             elif name == "capo":
                 if arg.isdigit() and int(arg) < 12:
                     song.capo = int(arg)
@@ -535,20 +542,24 @@ def stepper(kind: str, label: str, down: str, up: str) -> str:
 def render_song(song: Song, config: dict) -> str:
     tools = ""
     if song.has_chords:
-        # On screen the transpose stepper doubles as the key readout. The tags are for paper.
-        key = f'<span class="tag po">Key <b class="keyv">{esc(song.key)}</b></span>' if song.key else ""
+        key = (
+            f'<span class="tag"><span class="screen-label">Sounds in</span><span class="po">Key</span> '
+            f'<b class="keyv">{esc(song.key)}</b></span>' if song.key else ""
+        )
         tools = (
-            f'<div class="tools" lang="en">{key}<span class="tag po capotag" hidden>Capo <b class="capov">0</b></span>'
-            + stepper("t", "Key" if song.key else "Transpose", "Transpose down a semitone", "Transpose up a semitone")
-            + stepper("c", "Capo", "Capo down a fret", "Capo up a fret")
+            '<div class="tools" lang="en">'
+            + stepper("t", "Shape key" if song.key else "Transpose", "Lower chord shapes a semitone", "Raise chord shapes a semitone")
+            + stepper("c", "Capo fret", "Capo down a fret", "Capo up a fret")
+            + key + '<span class="tag po capotag" hidden>Capo <b class="capov">0</b></span>'
             + '<button type="button" class="reset" data-act="reset" hidden>Reset</button></div>'
         )
     lyrics = " ".join(line.text for line in song.lines)
-    query = searchable(f"{song.title} {song.slug.replace('-', ' ')} {lyrics}")
+    query = searchable(f"{song.title} {song.slug.replace('-', ' ')} {song.subtitle} {lyrics}")
     subtitle = f'<p class="sst">{esc(song.subtitle)}</p>' if song.subtitle else ""
+    csi = ' data-csi="' + " ".join(map(str, song.csi_numbers)) + '"' if song.csi_numbers else ""
     body = "".join(render_block(block, config) for block in song.blocks)
     return (
-        f'<article class="song" id="song-{song.number}" data-n="{song.number}" data-q="{esc(query)}"'
+        f'<article class="song" id="song-{song.number}" data-n="{song.number}" data-q="{esc(query)}"{csi}'
         f' data-key="{esc(song.key or song.first_chord)}" data-capo="{song.capo}"{" data-keyed" if song.key else ""}>'
         f'<header class="sh"><div class="sh-main"><span class="badge">{esc(config["song_label"])} <b>{song.number}</b></span>'
         f'<div><h2 class="st">{esc(song.title)}</h2>{subtitle}</div></div>{tools}</header>'

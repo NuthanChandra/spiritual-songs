@@ -1,6 +1,6 @@
 # ಆತ್ಮಿಕ ಹಾಡುಗಳು - Spiritual songs
 
-Twenty six Kannada worship songs with guitar chords, taken from the "Spiritual Songs" Google Doc.
+56 worship songs in Kannada script, including 54 with guitar chords. The book combines the original 26 songs with selections from the CSI song sheets.
 
 Each song is a small text file in [songs/](songs/).
 One command turns them into a single self-contained page, [songbook.html](songbook.html), that works on a phone, a laptop and on paper.
@@ -13,15 +13,15 @@ The PDF is the committed one, so refresh it with `python3 build.py pdf` when the
 
 To use it without a connection, open [songbook.html](songbook.html) in any browser.
 It is one file with the fonts built in, so it works offline and can be sent to a phone as is.
-[songbook.pdf](songbook.pdf) is the same book as a 13 page A4 printout.
+[songbook.pdf](songbook.pdf) is the same book as a 27-page A4 printout.
 
 What the page can do:
 
 | You want to | Do this |
 |---|---|
-| Find a song | Type in the search box: a song number, part of the title, any words from the lyrics, or the romanised name (for example `yesu`). Press `/` to jump to the box. |
-| Change the key | Use `Key - +` on a song. Every chord in that song moves by a semitone per click. |
-| Play with a capo | Use `Capo - +`. The chords change to the shapes you finger with the capo on that fret, and the key stays the same. |
+| Find a song | Search by book number, Kannada title or lyrics, romanised title, or a CSI reference such as `CSI 29`. Press `/` to jump to the box. |
+| Change the chord shapes | Choose the key you want to play with `Shape key - +`. The chords above the lyrics show those shapes. |
+| Play with a capo | Set `Capo fret` to the fret you use. `Sounds in` shows the key the singers hear. Am shapes at fret 2 sound in Bm. |
 | Sing without chords | The note button in the top bar hides and shows all chords. |
 | Read from a distance | The small and large `A` buttons change the lyric size. |
 | Switch light and dark | The sun or moon button. It follows your device until you choose. |
@@ -32,9 +32,8 @@ Your key, capo, text size and theme choices are remembered on that device.
 ### Songs with a capo
 
 Eleven songs are written in the doc as chord shapes played with a capo, for example song 24: Em shapes with the capo on fret 3, which sounds in Gm.
-Those songs open with `Capo` already set, so the page shows the same shapes as the doc.
-`Key` shows the key the song sounds in.
-Set `Capo` to 0 to see the chords without a capo.
+Those songs open with `Capo fret` already set, so the page shows the same shapes as the doc.
+Song 1 opens in B♭ minor with an Am shape at fret 1. Choosing fret 2 keeps the Am shape and raises the sounding key to B minor.
 Printing uses whatever is on screen: the keys you picked, and only the songs that match your search.
 That makes it easy to print a set list in the right keys.
 
@@ -90,7 +89,7 @@ iPhone HEIC photos are converted with the `sips` tool that comes with macOS.
 python3 build.py new silent-night
 ```
 
-This creates `songs/27-silent-night.cho` from the template, using the next free song number.
+This creates a `silent-night.cho` file from the template, prefixed with the next free song number.
 Open that file, replace the sample lines with your song, then rebuild:
 
 ```bash
@@ -134,10 +133,10 @@ This is all of [songs/_template.cho](songs/_template.cho):
 | Write this | To get this |
 |---|---|
 | `{title: ...}` | The song title, shown on the song and in the contents. |
-| `{key: D}` | The key the chords are written in. Optional, but it makes the `Key` control show real key names. |
+| `{key: D}` | The key the chords are written in. Optional, but it makes the `Shape key` control show real key names. |
 | `{capo: 2}` | A capo position the song starts with. Optional. See the note on capo songs below. |
 | `[D]` before a letter | The chord D above that letter. |
-| `{start_of_chorus}` ... `{end_of_chorus}` | A chorus, shown highlighted. |
+| `{start_of_chorus}` ... `{end_of_chorus}` | A chorus, aligned with the verse text. |
 | `{start_of_verse}` ... `{end_of_verse}` | A verse. Verses are numbered automatically. |
 | `{start_of_bridge}` ... `{end_of_bridge}` | A bridge or second refrain. |
 | `{chorus: first words}` | The "back to the chorus" cue under the section before it. |
@@ -154,7 +153,7 @@ The chords in a song file are always the chords as they sound, not the shapes.
 `{capo: 3}` then tells the page to show the shapes for a capo on fret 3.
 So a song played as Em shapes with the capo on fret 3 is written in Gm: `{key: Gm}`, `{capo: 3}`, and `[Gm]` where you finger Em.
 Each capo song file says at the top which shapes it uses.
-To add chords to such a song, open the page, set `Capo` to 0 on that song, and write the chords you see in that key.
+To see the chords as written in the song file, set `Capo fret` to 0 and choose the file’s key under `Shape key`.
 
 ### Placing chords in Kannada text
 
@@ -206,7 +205,11 @@ Edit the files above and rebuild instead of editing them by hand.
 
 ## Where the songs came from
 
-The lyrics and chords come from the Google Doc "Spiritual Songs", a two column document with 26 numbered songs.
+Songs 27–56 come from the selected CSI song sheets. CSI 6 and 29 share book entry 30. CSI 59 uses the existing arrangement in book entry 22. You can search for a CSI number to open its song. A song file can carry several references, as in `{meta: csi 6 29}`.
+
+CSI 10 and 25 are lyrics-only. The other CSI arrangements cite their music source in the song file. Arrangement notes are kept in source comments. Where a matching publication or performance was found, the song file links it in a `# Lyric comparison` comment. Readings that still need confirmation are marked `# Scan check`.
+
+Songs 1–26 come from the Google Doc "Spiritual Songs", a two column document with 26 numbered songs.
 The lyrics were copied by a script from the doc's text export, not retyped, and are kept as written, including spellings.
 A second script, which shares no code with the first, compared every song file with the doc again: the letters of the lyrics in order, and the chords in order as the page shows them.
 All 26 songs match.
@@ -226,7 +229,7 @@ What was changed on the way in:
 | Repeat marks written as `(2)`, `=2`, `\|2\|`, `\|\|2\|\|`, `- 2`, `-2` and `[3]` | The book's repeat mark. |
 | A repeat mark in the middle of a line (song 11, verse 2) | The line is split there, so each half carries its own repeat mark. |
 | Refrain cues such as `\|\| ಏನಾದರು \|\|`, `//ಎಬಿನೇಜರೇ//`, `(ನಿನ್ನಲ್ಲಿಯೇ-)` and `– ಆರಾಧನೆ` | The "back to the chorus" cue under that stanza. |
-| Verse numbers, and the labels `ಪ\|\|` and `ಪಲ್ಲವಿ :` | Numbered verses and a highlighted chorus. |
+| Verse numbers, and the labels `ಪ\|\|` and `ಪಲ್ಲವಿ :` | Numbered verses and a chorus set in the same type as the verses. |
 | `(4) G C` at the end of a line in song 3 | The repeat mark stays on the line, and `G C` becomes a chord row under it. |
 | `\|\| ... \|\|` around the second refrain of song 19 | A bridge, without the bars. |
 | A missing space before `[Em]` in song 24 (`ದೇವಾ[Em]ಕಾಪಾಡಿದೆ`) | The space is added, as in the line that repeats it. |

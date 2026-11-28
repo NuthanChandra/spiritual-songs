@@ -253,6 +253,15 @@ class RenderTest(unittest.TestCase):
     def test_search_text_is_lowercase_and_free_of_joiners(self):
         self.assertEqual(build.searchable(f"  ಕ್ರಿಸ್{ZWNJ}ಮಸ್   Silent NIGHT "), "ಕ್ರಿಸ್ಮಸ್ silent night")
 
+    def test_two_csi_references_share_one_numbered_song(self):
+        entry = song("{title: ಆರಾಧನೆ}\n{meta: csi 6 29}\nಆರಾಧನೆ", "30-aradhane.cho")
+        article = build.render_song(entry, build.load_config())
+        self.assertIn('id="song-30"', article)
+        self.assertIn('data-csi="6 29"', article)
+        self.assertNotIn("CSI 6", article)
+        self.assertNotIn('<p class="sst">', article)
+        self.assertIn("aradhane", article)
+
 
 class BookTest(unittest.TestCase):
     def test_every_bundled_song_parses_without_warnings(self):

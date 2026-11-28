@@ -12,55 +12,81 @@
   const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
 
   // ---- chords -------------------------------------------------------------
-  const SHARP = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
-  const FLAT = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
-  const PITCH = { C: 0, 'B#': 0, 'C#': 1, Db: 1, D: 2, 'D#': 3, Eb: 3, E: 4, Fb: 4, F: 5, 'E#': 5, 'F#': 6, Gb: 6, G: 7, 'G#': 8, Ab: 8, A: 9, 'A#': 10, Bb: 10, B: 11, Cb: 11 };
-  const PART = /^([A-G][#b]?)(.*)$/;
+  const LETTERS = 'CDEFGAB';
+  const NATURAL = [0, 2, 4, 5, 7, 9, 11];
+  // Use common guitar key names when a move gives us a choice, e.g. Db major or C# minor.
+  const MAJOR_KEYS = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'];
+  const MINOR_KEYS = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'G#', 'A', 'Bb', 'B'];
+  const MAJOR_SCALE = [0, 2, 4, 5, 7, 9, 11];
+  const MINOR_SCALE = [0, 2, 3, 5, 7, 8, 10];
+  const PART = /^([A-G])([#b]?)(.*)$/;
+  const mod12 = (n) => ((n % 12) + 12) % 12;
+  const pitchOf = (letter, accidental) =>
+    mod12(NATURAL[LETTERS.indexOf(letter)] + ({ '#': 1, 'b': -1, '': 0 })[accidental]);
 
-  // Move a chord by a number of semitones. "D/F#" style chords move both halves.
-  function shift(chord, semitones, flats) {
-    if (!semitones) return chord;
-    return chord.split('/').map((part) => {
-      const m = PART.exec(part);
-      if (!m) return part;
-      const pitch = (((PITCH[m[1]] + semitones) % 12) + 12) % 12;
-      return (flats ? FLAT : SHARP)[pitch] + m[2];
-    }).join('/');
+  function transposition(key, semitones) {
+    const tonic = PART.exec(key);
+    if (!tonic || mod12(semitones) === 0) return { key, chord: (chord) => chord };
+
+    const sourcePitch = pitchOf(tonic[1], tonic[2]);
+    const minor = /^(?:m(?!aj)|-)/.test(tonic[3]);
+    const target = (minor ? MINOR_KEYS : MAJOR_KEYS)[mod12(sourcePitch + semitones)];
+    const scale = minor ? MINOR_SCALE : MAJOR_SCALE;
+    const sourceLetter = LETTERS.indexOf(tonic[1]);
+    const targetLetter = LETTERS.indexOf(target[0]);
+
+    function movePart(part) {
+      const note = PART.exec(part);
+      if (!note) return part;
+      const pitch = pitchOf(note[1], note[2]);
+      // A scale has one of each letter. Keep that degree in the new key, even
+      // when the source chart used an equivalent spelling (e.g. A# for Bb in F).
+      const degree = scale.indexOf(mod12(pitch - sourcePitch));
+      const steps = degree >= 0 ? degree : LETTERS.indexOf(note[1]) - sourceLetter;
+      const letter = (targetLetter + steps + 7) % 7;
+      const accidental = mod12(pitch + semitones - NATURAL[letter] + 6) - 6;
+      const sign = accidental < 0 ? 'b' : '#';
+      return LETTERS[letter] + sign.repeat(Math.abs(accidental)) + note[3];
+    }
+
+    return { key: target + tonic[3], chord: (chord) => chord.split('/').map(movePart).join('/') };
   }
 
-  // Keys that are conventionally spelled with flats (F, Bb, Eb, Ab, Db and their relative minors).
-  function usesFlats(key) {
-    const m = PART.exec(key || '');
-    if (!m) return false;
-    const minor = /^m(?!aj)/.test(m[2]);
-    return [5, 10, 3, 8, 1].includes((PITCH[m[1]] + (minor ? 3 : 0)) % 12);
+  function songSettings(song) {
+    const originalCapo = Number(song.dataset.capo);
+    const saved = state.songs[song.id] || {};
+    const capo = saved.c ?? originalCapo;
+    let steps = saved.shapeSteps ?? 0;
+    if (saved.shapeSteps == null && Number.isInteger(saved.t)) {
+      // Older charts saved the selected sounding key. For a custom setup,
+      // keep that selection in the newly labelled shape-key control.
+      const custom = saved.t !== 0 || capo !== originalCapo;
+      steps = custom && song.hasAttribute('data-keyed') ? (saved.t + originalCapo) % 12 : saved.t;
+    }
+    return { steps, capo, originalCapo };
   }
-
-  const spell = (chord, semitones) => shift(chord, semitones, usesFlats(shift(chord, semitones, false)));
 
   function renderSong(song) {
-    const saved = state.songs[song.id] || {};
-    const transpose = saved.t || 0;
-    const capo = saved.c ?? Number(song.dataset.capo);
-    // What you finger is the sounding chord lowered by the capo position.
-    const move = transpose - capo;
-    const flats = usesFlats(shift(song.dataset.key, move, false));
-    for (const el of $$('.ch', song)) el.textContent = shift(el.dataset.c, move, flats);
+    const { steps, capo, originalCapo } = songSettings(song);
+    // Stored chords are concert pitches at the original capo. Convert those
+    // to shapes once, then apply the player's chosen shape transposition.
+    const shapeMove = steps - originalCapo;
+    const shapes = transposition(song.dataset.key, shapeMove);
+    for (const el of $$('.ch', song)) el.textContent = shapes.chord(el.dataset.c);
 
     const set = (selector, text) => { const el = $(selector, song); if (el) el.textContent = text; };
-    // With a known key the stepper shows the key you end up in, otherwise the number of semitones moved.
-    const key = spell(song.dataset.key, transpose);
-    const offset = transpose > 0 ? '+' + transpose : String(transpose).replace('-', '−');
-    set('.keyv', key);
-    set('.tv', song.hasAttribute('data-keyed') ? key : offset);
+    const keyed = song.hasAttribute('data-keyed');
+    const offset = steps > 0 ? '+' + steps : String(steps).replace('-', '−');
+    set('.tv', keyed ? shapes.key : offset);
+    set('.keyv', transposition(song.dataset.key, shapeMove + capo).key);
     set('.cv', capo);
     set('.capov', capo);
     const capoTag = $('.capotag', song);
     if (capoTag) capoTag.hidden = capo === 0;
     const reset = $('.reset', song);
-    if (reset) reset.hidden = transpose === 0 && capo === Number(song.dataset.capo);
+    if (reset) reset.hidden = steps === 0 && capo === originalCapo;
     const limit = (act, off) => { const b = $(`[data-act="${act}"]`, song); if (b) b.disabled = off; };
-    limit('t-', transpose <= -11); limit('t+', transpose >= 11);
+    limit('t-', !keyed && steps <= -11); limit('t+', !keyed && steps >= 11);
     limit('c-', capo <= 0); limit('c+', capo >= 11);
   }
 
@@ -68,14 +94,18 @@
     const button = event.target.closest('[data-act]');
     if (!button) return;
     const song = button.closest('.song');
-    const saved = state.songs[song.id] || {};
-    const transpose = saved.t || 0;
-    const capo = saved.c ?? Number(song.dataset.capo);
-    const next = {
-      't-': { t: transpose - 1, c: capo }, 't+': { t: transpose + 1, c: capo },
-      'c-': { t: transpose, c: capo - 1 }, 'c+': { t: transpose, c: capo + 1 },
-    }[button.dataset.act];
-    if (next) state.songs[song.id] = next; else delete state.songs[song.id];
+    const { steps, capo } = songSettings(song);
+    const act = button.dataset.act;
+    if (act === 'reset') {
+      delete state.songs[song.id];
+    } else {
+      const nextSteps = steps + (act === 't+' ? 1 : act === 't-' ? -1 : 0);
+      const nextCapo = capo + (act === 'c+' ? 1 : act === 'c-' ? -1 : 0);
+      state.songs[song.id] = {
+        shapeSteps: song.hasAttribute('data-keyed') ? nextSteps % 12 : nextSteps,
+        c: nextCapo,
+      };
+    }
     save();
     renderSong(song);
   });
@@ -87,10 +117,12 @@
 
   function filter() {
     const query = normalise(input.value);
+    const csi = /^csi\s*#?\s*(\d+)$/.exec(query);
     const byNumber = /^\d+$/.test(query);
     let shown = 0;
     for (const song of $$('.song')) {
-      const hit = !query || (byNumber ? song.dataset.n.startsWith(query) : song.dataset.q.includes(query));
+      const hit = csi ? (song.dataset.csi || '').split(' ').includes(csi[1]) :
+        !query || (byNumber ? song.dataset.n.startsWith(query) : song.dataset.q.includes(query));
       song.hidden = !hit;
       $(`.toc li[data-n="${song.dataset.n}"]`).hidden = !hit;
       if (hit) shown += 1;
