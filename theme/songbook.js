@@ -3,7 +3,7 @@
 (() => {
   const root = document.documentElement;
   const STORE = 'songbook:' + root.dataset.book;
-  const SCALES = [0.85, 0.925, 1, 1.1, 1.2, 1.35, 1.5];
+  const SCALES = [0.775, 0.85, 0.925, 1, 1.1, 1.2, 1.35, 1.5];
 
   const state = { theme: null, chords: true, scale: 1, songs: {} };
   try { Object.assign(state, JSON.parse(localStorage.getItem(STORE))); } catch (e) { /* private mode or blocked */ }
@@ -120,7 +120,7 @@
   }
   const resize = (step) => {
     const at = SCALES.indexOf(state.scale);
-    state.scale = SCALES[Math.min(SCALES.length - 1, Math.max(0, (at < 0 ? 2 : at) + step))];
+    state.scale = SCALES[Math.min(SCALES.length - 1, Math.max(0, at + step))];
     save(); applyDisplay();
   };
   $('#b-chords').addEventListener('click', () => { state.chords = !state.chords; save(); applyDisplay(); });

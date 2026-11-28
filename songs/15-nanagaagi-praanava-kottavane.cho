@@ -1,30 +1,35 @@
 {title: ನನಗಾಗಿ ಪ್ರಾಣವ ಕೊಟ್ಟವನೇ}
-{subtitle: Key F}
+{key: F}
+
+# Adapted from KLIFE Church's F chart for the Tamil version, Enakkai Jeevan Vittavarae.
+# https://klifechurch.com/enakkai-jeevan-vittavarae/
+# The Kannada verses correspond to verses 1, 2 and 4 in that chart.
 
 {start_of_verse}
-ನನಗಾಗಿ ಪ್ರಾಣವ ಕೊಟ್ಟವನೇ
-ನನಗಾಗಿ ಜೀವಿಸ ಎದ್ದವನೇ
-ನನ್ನನ್ನು ಎಂದಿಗೂ ನಡಿಸುವನೇ
-ನನ್ನನ್ನು ಸಂದಿಸ ಬರುವವನೆ
+[F]ನನಗಾಗಿ ಪ್ರಾಣವ [Bb]ಕೊಟ್ಟವ[C]ನೇ
+[C7]ನನಗಾಗಿ ಜೀವಿಸ [F]ಎದ್ದವನೇ
+[F]ನನ್ನನ್ನು ಎಂದಿಗೂ [Bb]ನಡಿಸುವನೇ
+[C7]ನನ್ನನ್ನು ಸಂದಿಸ [F]ಬರುವವನೆ
 {end_of_verse}
 
+# The Kannada chorus fits different words to these phrases. Chord timing is approximate.
 {start_of_chorus}
-ಯೇಸು ನನಗೆ, ಸಾಕು ನನಗೆ
-ಯಾವ ಕಾಲದೊಳ್ ನನ್ನೊಂದಿಗಿರುವೆ
-ಎಲ್ಲಾ ಕಾಲದೊಳ್ ಯೇಸು ಸಾಕೆನಗೆ
+[F]ಯೇಸು [Bb]ನನಗೆ, [Gm]ಸಾಕು [C]ನನಗೆ
+[F]ಯಾವ ಕಾಲ[Bb]ದೊಳ್ [Gm]ನನ್ನೊಂದಿಗಿರುವೆ
+[C]ಎಲ್ಲಾ ಕಾಲದೊಳ್ [F]ಯೇಸು [C]ಸಾಕೆನ[F]ಗೆ
 {end_of_chorus}
 
 {start_of_verse}
-ಸೈತಾನ್‌ ಶೋಧನೆ ಹೆಚ್ಚಿದಾಗ್ಯೂ
-ನಿರಾಶೆ ಹೊಂದದೆ ಮುಂದೆ ಹೋಗುವೆ
-ಲೋಕದ ಆಶೆಯು ಸೋಲಿಸಿದರೂ
-ಜಯವನ್ನು ಹೊಂದಿ ಮುಂದೆ ಹೋಗುವೆ
+[F]ಸೈತಾನ್‌ ಶೋಧನೆ [Bb]ಹೆಚ್ಚಿದಾ[C]ಗ್ಯೂ
+[C7]ನಿರಾಶೆ ಹೊಂದದೆ [F]ಮುಂದೆ ಹೋಗುವೆ
+[F]ಲೋಕದ ಆಶೆಯು [Bb]ಸೋಲಿಸಿದರೂ
+[C7]ಜಯವನ್ನು ಹೊಂದಿ [F]ಮುಂದೆ ಹೋಗುವೆ
 {end_of_verse}
 {chorus: ಯೇಸು}
 
 {start_of_verse}
-ಮನುಷ್ಯರೆಲ್ಲರೂ ಕೈ ಬಿಟ್ಟರೂ
-ಶರೀರ ಅಳಿದು ಹೋದರೂ
-ಐಶ್ವರ್ಯ ಅಳಿದು ಹೋದರೂ
-ಯೋಗ್ಯತೆ ಇಲ್ಲವೆಂದು ತಳ್ಳಿಬಿಟ್ಟರೂ
+[F]ಮನುಷ್ಯರೆಲ್ಲರೂ [Bb]ಕೈ ಬಿಟ್ಟ[C]ರೂ
+[C7]ಶರೀರ ಅಳಿದು [F]ಹೋದರೂ
+[F]ಐಶ್ವರ್ಯ [Bb]ಅಳಿದು ಹೋದರೂ
+[C7]ಯೋಗ್ಯತೆ ಇಲ್ಲವೆಂದು [F]ತಳ್ಳಿಬಿಟ್ಟರೂ
 {end_of_verse}

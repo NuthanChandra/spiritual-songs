@@ -211,8 +211,9 @@ The lyrics were copied by a script from the doc's text export, not retyped, and 
 A second script, which shares no code with the first, compared every song file with the doc again: the letters of the lyrics in order, and the chords in order as the page shows them.
 All 26 songs match.
 
-Songs 15 and 17 have no chords in the doc.
-The key the doc names for them is shown under the title.
+Songs 15 and 17 had only a key in the doc. Their song files now include chord charts in those keys.
+Song 15 uses an F major arrangement adapted to the Kannada words. The timing of the chorus changes is approximate. [KLIFE Church chart](https://klifechurch.com/enakkai-jeevan-vittavarae/)
+Song 17 follows a romanised Kannada chart in E minor. [Guvna Guitars chart](https://guvnaguitars.com/tab/ashrayavu-neene-yesayya/)
 
 What was changed on the way in:
 
