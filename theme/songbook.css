@@ -1,0 +1,260 @@
+/* Songbook theme. Colours live in the two blocks below, one per theme. */
+:root {
+  --paper: #f6f0e3;
+  --card: #fffdf8;
+  --ink: #22302a;
+  --muted: #667066;
+  --line: #e5dac4;
+  --pine: #1e4d3b;
+  --pine-soft: #e6efe9;
+  --berry: #a61e2e;
+  --gold: #b0842a;
+  --gold-soft: #f8efd9;
+  --chord: #a61e2e;
+  --shadow: 0 1px 2px rgb(60 45 20 / 0.05), 0 10px 26px -14px rgb(60 45 20 / 0.22);
+  --scale: 1;
+  --gutter: 2.4em;
+  --font-kn: "Noto Serif Kannada", "Kannada MN", "Kannada Sangam MN", "Noto Sans Kannada", "Tunga", "Nirmala UI", serif;
+  --font-ui: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --paper: #0f1512;
+  --card: #161e1a;
+  --ink: #ece5d6;
+  --muted: #9aa69d;
+  --line: #2b362f;
+  --pine: #8fd0ae;
+  --pine-soft: #1c2b24;
+  --berry: #ff9aa2;
+  --gold: #e2bd6b;
+  --gold-soft: #262214;
+  --chord: #ffa3a9;
+  --shadow: none;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-kn);
+  font-size: 1rem;
+  line-height: 1.6;
+  /* Kannada letters with a stacked consonant overhang to the right, which eats the gap between words. */
+  word-spacing: 0.16em;
+  -webkit-font-smoothing: antialiased;
+}
+[hidden] { display: none !important; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--pine); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ic { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---- top bar ---- */
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--paper);
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  -webkit-backdrop-filter: blur(12px) saturate(1.3);
+  backdrop-filter: blur(12px) saturate(1.3);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-ui);
+  word-spacing: normal;
+}
+.bar-in {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--pine);
+  font: 700 1rem/1.4 var(--font-kn);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.star { width: 1.25rem; height: 1.25rem; fill: var(--gold); flex: none; }
+.search { position: relative; flex: 1; min-width: 0; color: var(--muted); }
+.search .ic { position: absolute; left: 0.8rem; top: 50%; translate: 0 -50%; pointer-events: none; }
+.search input {
+  width: 100%;
+  height: 2.5rem;
+  padding: 0 0.9rem 0 2.4rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font: 400 0.95rem var(--font-ui), var(--font-kn);
+}
+.search input::placeholder { color: var(--muted); opacity: 1; }
+.btns { display: flex; gap: 0.2rem; }
+.btns button {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: none;
+  cursor: pointer;
+  font-size: 1.05rem;
+}
+.btns button:hover { background: var(--pine-soft); }
+.btns button[aria-pressed="true"] { background: var(--pine-soft); color: var(--pine); }
+.btns button:disabled { opacity: 0.35; cursor: default; background: none; }
+.a-s { font: 700 0.8rem/1 var(--font-ui); }
+.a-l { font: 700 1.2rem/1 var(--font-ui); }
+:root[data-theme="light"] .i-sun, :root[data-theme="dark"] .i-moon { display: none; }
+
+/* ---- cover and index ---- */
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3.5rem; }
+.cover { text-align: center; padding: 1.75rem 0 2rem; }
+.orn { display: flex; align-items: center; justify-content: center; gap: 0.9rem; }
+.orn::before, .orn::after { content: ""; width: min(22vw, 7rem); height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+.orn::after { scale: -1 1; }
+.orn svg { width: 2.5rem; height: 2.5rem; fill: var(--gold); }
+.cover h1 { margin: 0.7rem 0 0.25rem; color: var(--pine); font-size: clamp(1.9rem, 6.5vw, 2.6rem); font-weight: 700; line-height: 1.4; }
+.sub { margin: 0; color: var(--muted); font: 500 0.78rem var(--font-ui); letter-spacing: 0.14em; text-transform: uppercase; }
+.cnt { margin: 0.9rem 0 0; color: var(--berry); font-size: 0.95rem; font-weight: 600; }
+
+.toc, .song {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+.toc { padding: 1.1rem 1.1rem 1rem; margin-bottom: 1.5rem; }
+.toc h2 { margin: 0 0.5rem 0.5rem; color: var(--pine); font-size: 1.05rem; line-height: 1.5; }
+.toc ol { columns: 2 16rem; column-gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.toc li { break-inside: avoid; }
+.toc a { display: flex; align-items: baseline; gap: 0.65rem; padding: 0.4rem 0.5rem; border-radius: 9px; color: inherit; line-height: 1.55; text-decoration: none; }
+.toc a:hover { background: var(--pine-soft); }
+.tn { flex: none; min-width: 1.5rem; color: var(--berry); font: 700 0.85rem var(--font-ui); font-variant-numeric: tabular-nums; text-align: right; }
+.tt { flex: 1; min-width: 0; }
+.tc { flex: none; align-self: center; display: grid; color: var(--gold); font-size: 0.9rem; }
+.empty { padding: 2rem 0; color: var(--muted); font: 0.95rem var(--font-ui); text-align: center; }
+.empty b { color: var(--ink); }
+
+/* ---- a song ---- */
+.song { padding: 1.25rem 1.4rem 0.9rem; margin-bottom: 1.25rem; overflow-x: clip; }
+.sh { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; padding-bottom: 0.9rem; margin-bottom: 1.1rem; border-bottom: 1px solid var(--line); }
+.sh-main { display: flex; align-items: center; gap: 0.8rem; min-width: 0; }
+.badge { flex: none; padding: 0.1rem 0.8rem; border: 1.5px solid var(--pine); border-radius: 999px; color: var(--pine); font-size: 0.9rem; font-weight: 600; line-height: 1.65; white-space: nowrap; }
+.badge b { font: 700 1rem var(--font-ui); }
+.st { margin: 0; font-size: 1.3rem; font-weight: 700; line-height: 1.5; }
+.sst { margin: 0; color: var(--muted); font-size: 0.9rem; }
+
+.tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; color: var(--muted); font: 500 0.8rem var(--font-ui); word-spacing: normal; }
+.tag { padding: 0.25rem 0.55rem; border-radius: 8px; background: var(--gold-soft); color: var(--ink); line-height: 1.4; }
+.tag b { color: var(--berry); }
+.stp { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
+.stp-l { padding: 0 0.35rem 0 0.6rem; }
+.stp button { width: 1.9rem; height: 1.9rem; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; font-size: 1rem; line-height: 1; }
+.stp button:hover { background: var(--pine-soft); }
+.stp button:disabled { opacity: 0.3; cursor: default; background: none; }
+.stp output { min-width: 1.6rem; color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; text-align: center; }
+.stp .tv { min-width: 2.3rem; color: var(--berry); }
+.po { display: none; }
+.reset { padding: 0.2rem 0.3rem; border: 0; background: none; color: var(--pine); cursor: pointer; text-decoration: underline; }
+@media (pointer: coarse) { .stp button { width: 2.4rem; height: 2.4rem; } }
+
+.body { font-size: calc(1.125rem * var(--scale)); line-height: 1.75; }
+.bk { margin: 0 0 1.1em; }
+.bk:last-child { margin-bottom: 0.3em; }
+.verse { display: grid; grid-template-columns: var(--gutter) minmax(0, 1fr); align-items: baseline; }
+.vn { justify-self: start; min-width: 1.9em; height: 1.9em; border-radius: 50%; background: var(--pine-soft); color: var(--pine); font: 700 0.72em/1.9em var(--font-ui); text-align: center; }
+.chorus, .bridge, .plain { padding-left: calc(var(--gutter) - 3px); border-left: 3px solid transparent; }
+.chorus { padding-top: 0.6em; padding-bottom: 0.6em; padding-right: 1em; border-left-color: var(--gold); border-radius: 0 12px 12px 0; background: var(--gold-soft); font-weight: 600; }
+.bridge { border-left: 3px dotted var(--gold); }
+.note { margin: 0 0 1em var(--gutter); color: var(--muted); font-size: 0.85em; }
+
+/* Wrapped lines hang under the first so each sung line stays recognisable. */
+.ln { padding-left: 1.4em; text-indent: -1.4em; }
+.w { white-space: nowrap; }
+.sg { display: inline-block; vertical-align: baseline; text-indent: 0; }
+.ch { display: block; padding-right: 0.5em; color: var(--chord); font: 700 0.74em/1.3 var(--font-ui); white-space: nowrap; }
+.ly { display: block; }
+/* A chord with room to spare floats above its syllable instead of widening it. */
+.fit .ch { width: 0; padding-right: 0; }
+.ln.hc { line-height: 1.5; padding-top: 0.15em; }
+.co .ly { display: none; }
+.co .ch { font-size: 0.8em; padding-right: 0.65em; }
+.rp { display: inline-block; margin-left: 0.3em; padding: 0 0.4em; border: 1px solid currentColor; border-radius: 6px; color: var(--berry); font: 700 0.66em/1.5 var(--font-ui); text-indent: 0; vertical-align: 0.14em; }
+.cue { display: inline-flex; align-items: center; gap: 0.4em; margin-top: 0.5em; padding: 0 0.85em 0 0.6em; border-radius: 999px; background: var(--pine-soft); color: var(--pine); font-size: 0.84em; font-weight: 600; line-height: 1.8; }
+.chorus .cue { background: var(--card); }
+
+:root[data-chords="off"] :is(.ch, .co, .sg.e, .tools) { display: none; }
+:root[data-chords="off"] .ln.hc { line-height: inherit; padding-top: 0; }
+
+.sf { display: flex; justify-content: flex-end; margin-top: 0.5rem; }
+.sf a { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.25rem 0.5rem; border-radius: 8px; color: var(--muted); font-size: 0.8rem; text-decoration: none; }
+.sf a:hover { background: var(--pine-soft); color: var(--pine); }
+
+@media (max-width: 40rem) {
+  .brand { display: none; }
+}
+@media (max-width: 30rem) {
+  :root { --gutter: 2em; }
+  main { padding: 1rem 0.6rem 3rem; }
+  .bar-in { gap: 0.4rem; padding-left: max(0.6rem, env(safe-area-inset-left)); padding-right: max(0.6rem, env(safe-area-inset-right)); }
+  #b-print { display: none; }
+  .song { padding: 1rem 0.9rem 0.7rem; }
+  .toc { padding: 0.9rem 0.6rem 0.7rem; }
+  .st { font-size: 1.15rem; }
+  .chorus { padding-right: 0.6em; }
+}
+
+/* ---- paper ---- */
+@page {
+  size: A4;
+  margin: 15mm 14mm 18mm;
+  @bottom-center { content: counter(page); color: #777; font: 9pt sans-serif; }
+}
+@media print {
+  :root, :root[data-theme="dark"] {
+    --paper: #fff; --card: #fff; --ink: #111; --muted: #555; --line: #cfc6b4;
+    --pine: #1e4d3b; --pine-soft: #eef3ef; --berry: #9a1b29; --gold: #a47a22; --gold-soft: #faf3e2; --chord: #9a1b29;
+    --shadow: none; --scale: 1 !important;
+    color-scheme: light;
+  }
+  html { scroll-behavior: auto; }
+  body { font-size: 10.5pt; }
+  .bar, .stp, .reset, .sf, .empty { display: none !important; }
+  .po { display: inline-block; }
+  main { max-width: none; padding: 0; }
+  .cover { padding: 18mm 0 10mm; }
+  .toc, .song { border: 0; border-radius: 0; box-shadow: none; padding: 0; }
+  .toc { break-after: page; }
+  .toc ol { columns: 2; }
+  .songs { columns: 2; column-gap: 11mm; column-rule: 0.3pt solid var(--line); column-fill: auto; }
+  /* A song is never split, so nobody has to turn a page or jump columns mid-song. */
+  .song { margin: 0 0 7mm; overflow: visible; break-inside: avoid; }
+  .sh { flex-wrap: nowrap; align-items: flex-start; gap: 4mm; margin-bottom: 3.5mm; padding-bottom: 2mm; break-after: avoid; }
+  .sh-main { flex: 1; align-items: flex-start; }
+  .tools { flex: none; }
+  .st { font-size: 12.5pt; }
+  .badge { font-size: 9pt; }
+  .badge b { font-size: 10pt; }
+  .bk { margin-bottom: 0.9em; break-inside: avoid; }
+  .body { font-size: 10.5pt; line-height: 1.65; }
+  .chorus, .tag, .vn, .cue { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: inherit; text-decoration: none; }
+}

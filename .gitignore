@@ -1,0 +1,5 @@
+# A scan being imported by scan.py. It is deleted when the songs are accepted and never belongs in git.
+_import/
+__pycache__/
+_site/
+.DS_Store

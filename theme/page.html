@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="{{lang}}" data-book="{{id}}" data-theme="light" data-chords="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>{{title}}</title>
+<script>
+// Apply the saved theme before first paint so the page never flashes the wrong colours.
+(function () {
+  var root = document.documentElement, saved = {};
+  try { saved = JSON.parse(localStorage.getItem('songbook:' + root.dataset.book)) || {}; } catch (e) {}
+  root.dataset.theme = saved.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  if (saved.chords === false) root.dataset.chords = 'off';
+  if (saved.scale) root.style.setProperty('--scale', saved.scale);
+})();
+</script>
+<style>
+{{css}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v5h5"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13.5A8.5 8.5 0 1 1 10.5 3.5a6.6 6.6 0 0 0 10 10z"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 100 100"><path opacity=".45" d="M32 32 50 44 68 32 56 50 68 68 50 56 32 68 44 50Z"/><path d="M50 4 57 43 96 50 57 57 50 96 43 57 4 50 43 43Z"/></symbol>
+</svg>
+
+<header class="bar" lang="en">
+  <div class="bar-in">
+    <a class="brand" href="#top" lang="{{lang}}"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg>{{title}}</a>
+    <label class="search">
+      <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+      <span class="sr">Search songs</span>
+      <input id="q" type="search" placeholder="Search songs" title="Search by number, title or lyrics" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="btns">
+      <button type="button" id="b-chords" aria-pressed="true" title="Show or hide chords" aria-label="Show chords"><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg></button>
+      <button type="button" id="b-smaller" title="Smaller text" aria-label="Smaller text"><span class="a-s" aria-hidden="true">A</span></button>
+      <button type="button" id="b-larger" title="Larger text" aria-label="Larger text"><span class="a-l" aria-hidden="true">A</span></button>
+      <button type="button" id="b-theme" title="Light or dark" aria-label="Switch between light and dark"><svg class="ic i-moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="ic i-sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button type="button" id="b-print" title="Print or save as PDF" aria-label="Print or save as PDF"><svg class="ic" aria-hidden="true"><use href="#i-print"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="cover">
+    <div class="orn"><svg aria-hidden="true"><use href="#i-star"/></svg></div>
+    <h1>{{title}}</h1>
+    <p class="sub" lang="en">{{subtitle}}</p>
+    <p class="cnt">{{count}}</p>
+  </section>
+  {{toc}}
+  <p class="empty" id="empty" lang="en" hidden>No songs match <b></b>.</p>
+  <div class="songs">{{songs}}</div>
+</main>
+
+<script>
+{{js}}
+</script>
+</body>
+</html>

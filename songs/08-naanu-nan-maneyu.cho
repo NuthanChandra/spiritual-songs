@@ -1,0 +1,39 @@
+{title: ನಾನು ನನ್ ಮನೆಯು}
+{subtitle: Tempo 135}
+{key: Cm}
+{capo: 3}
+
+# The doc writes this song as Am shapes with a capo on fret 3.
+# The chords below are the sounding chords, in the key of Cm.
+# The page shows the Am shapes while Capo is 3, and these chords when Capo is 0.
+
+# In the doc the chords of this song are on a line of their own above the lyrics.
+# Each chord is placed on the letter under it, or on the word it sits just in front of.
+
+[Cm]ನಾನು ನನ್ [Bb]ಮನೆಯು ನಾನ್ ಮ[Ab]ನೆಯವರೆಲ್ಲರೂ [Bb]
+[Gm]ನಿನ್ನನ್ನೇ ಸ್ತುತಿಸುವೆ[Cm]ವು
+[Fm]ಗರ್ಭದಲ್ಲಿ [Bb]ಕಾದಂತೆ [Eb]ಕಾದೆ ಅದು ಅಳಿ[Fm]ಯದೆ ಕಾಪಾ[Bb]ಡಿ
+[Cm]ಕಾದೆ...
+
+{start_of_chorus}
+[Cm]ಎಬಿನೇಜರೇ [Ab]ಎಬಿನೇಜರೇ [Bb]ಇದುವರೆಗೂ ಹೊ[Gm]ತ್ತವರೇ [Cm]
+[Cm]ಎಬಿನೇಜರೇ ಎ[Ab]ಬಿನೇಜರೇ [Bb]ಇದುವರೆಗೂ ಕಾ[Gm]ದವರೇ [Cm]
+[Ab]ಸ್ತೋತ್ರ [Bb]ಸ್ತೋತ್ರ [Cm]ಸ್ತೋತ್ರ
+[Ab]ಇದುವರೆಗೂ [Bb]ಕಾದವರೆ [Cm]ಸ್ತೋತ್ರ
+{end_of_chorus}
+
+{start_of_verse}
+[Cm]ಬರಿದಾಗಿ [Gm]ಇದ್ದ ನನ್ನ ಜೀ[Ab]ವಿತ[Bb]ವೆಲ್ಲ ನಿನ್ನ ಕೃ[Gm]ಪೆಯಿಂದ
+ಆರಂಭಿಸಿ[Cm]ದೆ
+ಒಂದು [Fm]ಕೆಟ್ಟದ್ದು ಬ[Bb]ಯಸದ ತಂದೆ [Eb]ನಿನ್ನ [Fm]ಹಾಗೆ ಯಾರಿ[Bb]ಲ್ಲ
+[Eb]ತಂದೆ
+{end_of_verse}
+{chorus: ಎಬಿನೇಜರೇ}
+
+{start_of_verse}
+[Cm]ಆಯಾಯ ಗ[Gm]ಳಿಗೆಯಲ್ಲಿ ಅಗ[Ab]ತ್ಯಗಳೆಲ್ಲ[Bb]ವು ನಿನ್
+[Gm]ಕೃಪೆಯು ಒದಗಿಸಿ[Cm]ದೆ
+ನಿ [Fm]ನಡೆಸಿದ ರೀ[Bb]ತಿ ವರ್ಣಿ[Eb]ಸಲು ಪೂರ್ಣ ಪದಗಳೆ [Fm]ಇಲ್ಲ [Bb]
+ನ[Eb]ನ್ನಲ್ಲಿ
+{end_of_verse}
+{chorus: ಎಬಿನೇಜರೇ}

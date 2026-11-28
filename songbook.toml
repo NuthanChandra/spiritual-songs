@@ -1,0 +1,16 @@
+# Settings for the whole songbook. Change these, then run: python3 build.py
+
+# Used to remember your transpose, capo and theme choices in the browser.
+id = "spiritual-songs"
+
+title = "ಆತ್ಮಿಕ ಹಾಡುಗಳು"
+subtitle = "Spiritual songs with chords"
+
+# Language code of the lyrics, so browsers pick the right letter shapes.
+language = "kn"
+
+# Words used on the page.
+song_label = "ಹಾಡು"
+songs_label = "ಹಾಡುಗಳು"
+index_title = "ಪರಿವಿಡಿ"
+chorus_label = "ಪಲ್ಲವಿ"

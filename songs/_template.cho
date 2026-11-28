@@ -1,0 +1,35 @@
+# Song template.
+# Quickest way to use it:  python3 build.py new my-song-name
+# That copies this file to songs/NN-my-song-name.cho with the next free song number.
+# Fill it in, then run:    python3 build.py
+#
+# Lines starting with "#" are notes to yourself. They never appear in the songbook.
+# The song number comes from the file name: 17-my-song-name.cho is song 17.
+
+{title: ಹಾಡಿನ ಶೀರ್ಷಿಕೆ}
+
+# Optional. The key the chords are written in. Shown as "Key" and used when transposing.
+# Delete this line for a song without chords.
+{key: D}
+
+# Chorus. Put each chord in [square brackets] right before the letter it is played on.
+# A number in brackets at the end of a line, like (2), becomes a repeat mark.
+{start_of_chorus}
+[D]ಪಲ್ಲವಿಯ ಮೊದಲ [G]ಸಾಲು
+[A]ಪಲ್ಲವಿಯ ಎರಡನೇ [D]ಸಾಲು (2)
+{end_of_chorus}
+
+# Verses are numbered automatically, in the order they appear.
+{start_of_verse}
+[D]ಮೊದಲ ಚರಣದ ಮೊದಲ [Bm]ಸಾಲು
+[G]ಮೊದಲ ಚರಣದ ಎರಡನೇ [A]ಸಾಲು
+{end_of_verse}
+# "Back to the chorus" cue under the verse. Write the first words of the chorus.
+{chorus: ಪಲ್ಲವಿಯ ಮೊದಲ}
+
+# Lines without chords are fine too.
+{start_of_verse}
+ಎರಡನೇ ಚರಣದ ಮೊದಲ ಸಾಲು
+ಎರಡನೇ ಚರಣದ ಎರಡನೇ ಸಾಲು
+{end_of_verse}
+{chorus: ಪಲ್ಲವಿಯ ಮೊದಲ}
