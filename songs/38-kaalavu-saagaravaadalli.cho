@@ -3,14 +3,17 @@
 # Lyric comparison: https://pioneermissionarychurch.wordpress.com/kannada-songs/#kaalavu%20saagaravaagali
 # Arrangement: Recording-based arrangement · approximate changes
 {key: Ebm}
+{capo: 6}
+# Am shapes at fret 6 sound in Ebm.
 # Chord source: https://www.youtube.com/watch?v=aAW_6coJ5Vo
-# Abraham Barma lyric video matches both printed verses. Estimated accompaniment in E-flat minor. The refrain returns to Ebm near 0:57, 1:05 and 1:15. Word placements are approximate.
+# The captions and two pitch-adjusted audio checks place B, Abm and Db in the third refrain line at 1:08–1:11. Chordify estimates the tuning of this video at A=428.7 Hz. The book uses its nominal Eb minor key.
+# Chord comparison: https://chordify.net/chords/kalavu-sagaravagali-kaalavu-sagaravagali-kannada-christian-song-jesus-songs-abraham-barma
 
 {start_of_chorus}
-[Ebm]ಕಾಲವು ಸಾಗರವಾದಲ್ಲಿ
-[Gb]ನನ್ನಯ ನೆನಪು [Bb]ಬಂದಲ್ಲಿ
-[Abm]ನೀ ನನ್ನ [Db]ಬಳಿಗೆ ಬರುವೆಯಾ..?
-[Db]ನೀ ನನ್ನ [Ebm]ಮರೆತೆಯಾ..?
+[Ebm]ಕಾಲವು [Gb]ಸಾಗರವಾ[Abm]ದ[Ebm]ಲ್ಲಿ
+[Ebm]ನನ್ನಯ [Gb]ನೆನಪು ಬಂದ[Ebm]ಲ್ಲಿ
+[Ebm]ನೀ ನನ್ನ [B]ಬಳಿಗೆ [Abm]ಬರು[Db]ವೆಯಾ..?
+[Db]ನೀ ನನ್ನ ಮರೆತೆ[Ebm]ಯಾ..?
 {end_of_chorus}
 
 {start_of_verse}

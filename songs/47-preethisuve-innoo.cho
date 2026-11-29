@@ -2,18 +2,21 @@
 {meta: csi 13}
 # Lyric comparison: https://github.com/RajuShetty/Kannada-Christian-songs/blob/master/Pritisuve-innu-hecchagi.html
 {key: Fm}
+{capo: 1}
+# Em shapes at fret 1 sound in Fm.
 # Arrangement: Adapted chord chart
 # Chord source: https://www.songsofpraise.in/song.php?title=anbu-kooruvaen
 # Tamil Anbu Kooruvaen, chart displayed in F minor. The Ebenezer, El Roi and Jehovah Rapha stanzas match; Kannada placement is approximate.
+# The two Aaradhane phrases alternate in the published chart. Play the expanded line twice to preserve the four repeats in the sheet. The Kannada recording is also in F minor: https://chordu.com/chords-tabs--preethisuve-innu-hechagi-lyrical-version-kannada-christian-song-fatherberchamens-id_5M37pKZzQpg
 
 {start_of_chorus}
 [Fm]ಪ್ರೀತಿಸುವೆ [Bbm]ಇನ್ನೂ ಹೆಚ್ಚಾಗಿ [Eb]ಆರಾಧಿಪೆ ಇನ್ನೂ [Fm]ದಾಹದಿ
 [Fm]ಪೂರ್ಣ [Bbm]ಮನದಿಂದ [Eb]ಆರಾಧಿಪೆ [Fm]ಪೂರ್ಣ [Bbm]ಬಲದಿಂದ [Eb]ಪ್ರೀತಿಸುವೆ
-[Ab]ಆರಾ[Cm]ಧನೆ [Fm]ಆರಾಧನೆ (4)
+[Ab]ಆರಾಧನೆ [Cm]ಆರಾಧ[Fm]ನೆ [Db]ಆರಾಧನೆ [Eb]ಆರಾಧ[Fm]ನೆ (2)
 {end_of_chorus}
 
 {start_of_verse}
-[Fm]ಎಬಿನೇಝರೇ [Ab]ಎಬಿನೇಝರೇ [Eb]ಇದುವರೆಗೂ [Db]ಸಹಾಯ [Fm]ನೀನೆ
+[Fm]ಎಬಿನೇಝರೇ [Ab]ಎಬಿನೇಝರೇ [Eb]ಇದುವರೆ[Cm]ಗೂ [Db]ಸಹಾಯ [Fm]ನೀನೆ
 [Fm]ಇದುವರೆಗೂ [Eb]ಸಹಾಯ [Cm]ನೀನೆ [Fm]ನಿನ್ನ
 [Fm]ಪೂರ್ಣ [Bbm]ಮನದಿಂದ [Eb]ಆರಾಧಿಪೆ [Fm]ಪೂರ್ಣ [Bbm]ಬಲದಿಂದ [Eb]ಪ್ರೀತಿಸುವೆ
 {end_of_verse}

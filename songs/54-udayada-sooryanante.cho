@@ -3,16 +3,19 @@
 # Lyric comparison: https://banniriaradhisona.com/lyrics/68
 # Arrangement: Recording-based arrangement · approximate changes
 {key: Dm}
+{capo: 5}
+# Am shapes at fret 5 sound in Dm.
 # Chord source: https://www.youtube.com/watch?v=kzdZRf_1A0o
-# Judah Music Christmas carol. Listen for Dm–Bb–C–F near 0:28–0:40 and again around 0:47. Chords were estimated from harmonic changes. Word placement and verse accompaniment are approximate.
+# The returning chorus at 2:15–2:30 and the first line of verse 1 at 1:34–1:41 were checked against the singing.
+# Chord comparison: https://chordu.com/chords-tabs-udayada-suryananthe-ಉದಯದ-ಸೂರ್ಯನಂತೆ-kannada-christmas-carol-2021-id_kzdZRf_1A0o
 
 {start_of_chorus}
-[Dm]ಉದಯದ ಸೂರ್ಯನಂತೆ [Bb]ಹುಣ್ಣಿಮೆ ಚಂದ್ರನಂತೆ
-[C]ಮನೋಹರ ಕ್ರಿಸ್ತನು [F]ಅಮರ ಸಂದೇಶ [Dm]ತಂದನು
+[Dm]ಉದಯದ ಸೂರ್ಯನಂತೆ [Bb]ಹುಣ್ಣಿಮೆ ಚಂದ್ರನಂ[C]ತೆ
+[C]ಮನೋಹರ ಕ್ರಿಸ್ತ[F]ನು ಅಮರ ಸಂದೇಶ [Dm]ತಂದನು
 {end_of_chorus}
 
 {start_of_verse}
-[Dm]ಶಾರೋನಿನ ಪುಷ್ಪವಾಗಿ [Bb]ಶಾಂತಿಯ ರಾಜನಾಗಿ
+[Dm]ಶಾರೋನಿನ ಪುಷ್ಪ[Gm]ವಾಗಿ [C]ಶಾಂತಿಯ ರಾಜನಾಗಿ
 [C]ಶಾಪವ ನೀಗಿಸಲು [F]ಪಾಪವ ಪರಿಹರಿಸಲು
 [Gm]ಬಂದನು ಇಂದು [A]ಧರೆಯೊಳಗೆ ನೀತಿಯ [Dm]ಸೂರ್ಯನು
 {end_of_verse}

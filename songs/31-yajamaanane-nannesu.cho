@@ -2,14 +2,17 @@
 {meta: csi 30}
 # Lyric comparison: https://waytochurch.com/lyrics/song/19330/Yajamanane-nannesu-rajane
 {key: Cm}
+{capo: 3}
+# Am shapes at fret 3 sound in Cm.
 # Arrangement: Adapted chord chart
 # Chord source: https://songs.wcflondon.com/songs/ejamananae-en-yesu-rajanae/
 # Tamil church chart, adapted to the Kannada words.
+# The first verse in the church chart changes to G during “paralokam” and returns to Cm on the following word.
 
 [Cm]ಯಜಮಾನನೇ [Fm]ನನ್ನೇಸು [Cm]ರಾಜನೇ [Bb]ಆಸೆಯೆಲ್ಲಾ [G7]ಆಕಾಂಕ್ಷೆಯೆಲ್ಲಾ
-[G]ನಿನ್ನ ಚಿತ್ತ [Ab]ಮಾಡುವುದೊಂದೇ[Cm] [Cm]ಯಜಮಾನನೇ ಯಜಮಾನನೇ [Fm]ನನ್ನೇಸು [Cm]ರಾಜನೇ
+[G]ನಿನ್ನ ಚಿತ್ತ [Ab]ಮಾಡುವುದೊಂ[Cm]ದೇ [Cm]ಯಜಮಾನನೇ ಯಜಮಾನನೇ [Fm]ನನ್ನೇಸು [Cm]ರಾಜನೇ
 
-[Cm]ನಿನಗಾಗಿಯೇ [G]ಬಾಳುವೆ [Cm]ನಿನ್ನನ್ನೇ ಪ್ರೀತಿಸುವೆ [Ab]ಬಲಿಯಾಗಿ [Fm]ರಕ್ಷಿಸಿದೆ - [Cm]ನೀ [G]ಪರಲೋಕ [Cm]ತೆರೆದಿರುವೆ
+[Cm]ನಿನಗಾಗಿಯೇ [G]ಬಾಳುವೆ [Cm]ನಿನ್ನನ್ನೇ ಪ್ರೀತಿಸುವೆ [Ab]ಬಲಿಯಾಗಿ [Fm]ರಕ್ಷಿಸಿದೆ - ನೀ [Cm]ಪರಲೋ[G]ಕ [Cm]ತೆರೆದಿರುವೆ
 
 [Cm]ನನ್ [G]ಜೀವಮಾನವೆಲ್ಲಾ [Cm]ದುಡಿಯುವೆ ನಿನಗಾಗಿಯೇ [Ab]ಕರೆದಿರುವೆ ನಿನ್ನ [Fm]ಸೇವೆಗೆ - [Cm]ಅದನ್ನು [G]ನಾ [Cm]ಮರೆಯುವೆನೇ
 

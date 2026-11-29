@@ -3,8 +3,11 @@
 # Lyric comparison: https://github.com/RajuShetty/Kannada-Christian-songs/blob/master/A-ondu-dinadalli.html
 # Arrangement: Recording-based arrangement · approximate changes
 {key: Bbm}
+{capo: 1}
+# Am shapes at fret 1 sound in Bbm.
 # Chord source: https://www.youtube.com/watch?v=d5MxGbiM1A0
-# Pr. Paul Joy recording. Ebm, Ab, Db and F lead back to Bbm near 0:42–0:54. Chords were estimated from harmonic changes. Word placement and verse accompaniment are approximate.
+# Verse 2 was checked around 2:40–2:49 and the last line of verse 3 at 3:59–4:04. The decoration on the held final syllables is uncertain.
+# Chord comparison: https://chordu.com/chords-tabs-𝐀𝐚-𝐎𝐧𝐝𝐮-𝐃𝐢𝐧𝐚𝐝𝐚𝐥𝐥𝐢-ಆ-ಒಂದು-ದಿನದಲ್ಲಿ-ಆ-ಒಂದು-ಬೆಳಕಿನಲ್ಲಿ-𝐊𝐚𝐧𝐧𝐚𝐝𝐚-𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬-𝐒𝐨𝐧𝐠-ಕ್ರಿಸ್ಮಸ್-ಹಾಡು-id_d5MxGbiM1A0
 
 {start_of_chorus}
 [Bbm]ಆ ಒಂದು ದಿನದಲ್ಲಿ [Ebm]ಆ ಒಂದು ಬೆಳಕಿನಲ್ಲಿ
@@ -18,13 +21,13 @@
 {chorus: ಆ ಒಂದು}
 
 {start_of_verse}
-[Bbm]ಹಾಡುತ್ತಾ ದೂತರು [Ebm]ಜಗಕ್ಕೆಲ್ಲಾ ಸಾರಿದರು
-[Ab]ಯೇಸುವಿನ ಆ [F]ಜನನ [Bbm]ವಾರ್ತೆಯಾ (2)
+[Bbm]ಹಾಡುತ್ತಾ ದೂತರು [Gb]ಜಗ[Fm]ಕ್ಕೆಲ್ಲಾ ಸಾ[Ebm]ರಿದರು
+[Ab]ಯೇಸುವಿ[Db]ನ ಆ [F]ಜನನ ವಾರ್ತೆಯಾ (2)
 {end_of_verse}
 {chorus: ಆ ಒಂದು}
 
 {start_of_verse}
 [Bbm]ಬನ್ನಿರಿ ಎಲ್ಲರೂ [Ebm]ಗೋದಲಿಯ ಬಳಿಗೆ
-[Ab]ಯೇಸುವನ್ನು [F]ನೋಡಿ [Bbm]ಸಂತೋಷಿಸುವಾ.. (2)
+[Ab]ಯೇಸುವನ್ನು [Db]ನೋಡಿ [F]ಸಂತೋಷಿಸುವಾ.. (2)
 {end_of_verse}
 {chorus: ಆ ಒಂದು}

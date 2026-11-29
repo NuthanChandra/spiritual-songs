@@ -4,7 +4,7 @@
 # Arrangement: Recording-based arrangement · approximate changes
 {key: Em}
 # Chord source: https://www.youtube.com/watch?v=feOk9tnvTdM
-# The recording cycles Em–Am–D–Em near 0:35–0:43, then repeats the phrase. Chords were estimated from harmonic changes. Word placement and verse accompaniment are approximate.
+# The changes to D in the first two verses align with the held syllables near 1:45, 1:52 and 3:45. The recording alternates E major and E minor. Some verse harmonies remain uncertain.
 
 {start_of_chorus}
 [Em]ದೇವರು ನನಗೆ [Am]ಆಶ್ರಯ ದುರ್ಗ
@@ -14,13 +14,13 @@
 {end_of_chorus}
 
 {start_of_verse}
-[Em]ಹಸಿರುಗಾವಲಲ್ಲಿ [C]ನನ್ನನ್ನು ಮೇಯಿಸುವನು
-[Am]ತಂಪಾದ ಬುಗ್ಗೆಯಿಂದ [D]ದಾಹವ ತಣಿಸುವನು
+[Em]ಹಸಿರುಗಾವಲ[D]ಲ್ಲಿ [G]ನನ್ನನ್ನು ಮೇಯಿಸುವನು
+[Em]ತಂಪಾದ ಬುಗ್ಗೆಯಿಂ[D]ದ [G]ದಾಹವ ತಣಿಸುವನು
 [B]ನನ್ನ ಪ್ರಾಣವನ್ನು [Em]ಉಜ್ಜೀವಗೊಳಿಸುವನು (2)
 {end_of_verse}
 
 {start_of_verse}
-[Em]ವೈರಿಗಳ ಎದುರಲ್ಲಿ [C]ಔತಣ ಬಡಿಸುವನು
+[Em]ವೈರಿಗಳ ಎದುರ[D]ಲ್ಲಿ [C]ಔತಣ ಬಡಿಸುವನು
 [Am]ನನ್ನಯ ಶಿರದಲ್ಲಿ [D]ತೈಲವ ಹಚ್ಚುವನು (2)
 [D]ಜೀವಮಾನವೆಲ್ಲಾ ಶುಭವ [Em]ನೀಡುವನು
 [B]ಜೀವಮಾನವೆಲ್ಲಾ ಕೃಪೆಯ [Em]ತೋರುವನು (2)
@@ -28,7 +28,7 @@
 
 {start_of_verse}
 [Em]ಪ್ರೀತಿ ಕೃಪೆಗಳೆಂಬ [Am]ಕಿರೀಟ ತೊಡಿಸುವನು
-[D]ಶ್ರೇಷ್ಠ ವರಗಳಿಂದ [Em]ನಿನ್ನಾಸೆ ಪೂರೈಸುವ
+[Em]ಶ್ರೇಷ್ಠ ವರಗಳಿಂದ ನಿನ್ನಾಸೆ ಪೂರೈಸುವ
 [Am]ಹದ್ದಿಗೆ ಬರುವಂತೆ [B]ಯೌವನ [Em]ಬರಮಾಡುವ
 {end_of_verse}
 {chorus: ದೇವರು ನನಗೆ}

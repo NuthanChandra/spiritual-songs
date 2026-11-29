@@ -8,6 +8,23 @@
   const state = { theme: null, chords: true, scale: 1, songs: {} };
   try { Object.assign(state, JSON.parse(localStorage.getItem(STORE))); } catch (e) { /* private mode or blocked */ }
   const save = () => { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) { /* not fatal */ } };
+  // In the first edition the CSI songs occupied different book numbers.
+  if (state.numberingVersion == null) {
+    const previousNumbers = [
+      39, 37, 41, 43, 45, 49, 55, 34, 42, 44, 46, 56,
+      27, 28, 29, 30, 31, 32, 33, 35, 36, 38, 40, 47,
+      48, 50, 51, 52, 53, 54,
+    ];
+    const previousSettings = { ...state.songs };
+    previousNumbers.forEach((oldNumber, index) => {
+      const key = 'song-' + (27 + index);
+      const saved = previousSettings['song-' + oldNumber];
+      if (saved) state.songs[key] = saved;
+      else delete state.songs[key];
+    });
+    state.numberingVersion = 2;
+    save();
+  }
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
 

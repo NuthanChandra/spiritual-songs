@@ -2,13 +2,16 @@
 {meta: csi 64}
 # Lyric comparison: https://tamilchristiansongs.in/tamil/chords/yesuvai-pol-alakullor/
 {key: F}
+{capo: 5}
+# C shapes at fret 5 sound in F.
 # Arrangement: Adapted chord chart
 # Chord source: https://tamilchristiansongs.in/tamil/chords/yesuvai-pol-alakullor/
 # Tamil chart. The chorus about the jewel and the two printed stanzas match. Chord placement follows the Kannada words.
+# The source changes to Dm on the final syllable of the corresponding word for “on earth”.
 
 {start_of_chorus}
 [F]ಯೇಸುವಿನಂತ ಸುಂದರನು [Bb]ಯಾರನ್ನೂ [F]ಭೂಮಿಯಲ್ಲಿ [F]ಈ ವರೆಗೆ ಕಂಡಿದ್ದಿಲ್ಲ [C]ಕಾಣುವುದೂ [F]ಇಲ್ಲ
-[F]ಪೂರ್ಣ ಸೌಂದರ್ಯ[Am]ನು [Dm]ಭೂಮಿಲಿ ನನ್ನ [F]ಬಾಳಲ್ಲಿ ನೀನೆ ಸಾಕು ಬೇರೆ ಬೇಡ [Bb]ನನ್ನ ಪ್ರಿಯ [F]ಯೇಸುವೆ
+[F]ಪೂರ್ಣ ಸೌಂದರ್ಯ[Am]ನು ಭೂಮಿ[Dm]ಲಿ ನನ್ನ [F]ಬಾಳಲ್ಲಿ ನೀನೆ ಸಾಕು ಬೇರೆ ಬೇಡ [Bb]ನನ್ನ ಪ್ರಿಯ [F]ಯೇಸುವೆ
 [F]ಮಣ್ಣಿಗಾಗಿ ಮಾಣಿಕ್ಯವ [C]ನಾನು [F]ತೊರೆಯೆ
 {end_of_chorus}
 

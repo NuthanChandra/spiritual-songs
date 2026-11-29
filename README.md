@@ -1,6 +1,6 @@
 # ಆತ್ಮಿಕ ಹಾಡುಗಳು - Spiritual songs
 
-56 worship songs in Kannada script, including 54 with guitar chords. The book combines the original 26 songs with selections from the CSI song sheets.
+56 worship songs in Kannada script, including 53 with guitar chords. The book combines the original 26 songs with selections from the CSI song sheets.
 
 Each song is a small text file in [songs/](songs/).
 One command turns them into a single self-contained page, [songbook.html](songbook.html), that works on a phone, a laptop and on paper.
@@ -13,7 +13,7 @@ The PDF is the committed one, so refresh it with `python3 build.py pdf` when the
 
 To use it without a connection, open [songbook.html](songbook.html) in any browser.
 It is one file with the fonts built in, so it works offline and can be sent to a phone as is.
-[songbook.pdf](songbook.pdf) is the same book as a 27-page A4 printout.
+[songbook.pdf](songbook.pdf) is the same book as a 28-page A4 printout.
 
 What the page can do:
 
@@ -32,7 +32,7 @@ Your key, capo, text size and theme choices are remembered on that device.
 ### Songs with a capo
 
 Eleven songs are written in the doc as chord shapes played with a capo, for example song 24: Em shapes with the capo on fret 3, which sounds in Gm.
-Those songs open with `Capo fret` already set, so the page shows the same shapes as the doc.
+The page opens with the document’s capo and shapes for those songs. The CSI entries with a suggested capo also open with their guitar shapes selected.
 Song 1 opens in B♭ minor with an Am shape at fret 1. Choosing fret 2 keeps the Am shape and raises the sounding key to B minor.
 Printing uses whatever is on screen: the keys you picked, and only the songs that match your search.
 That makes it easy to print a set list in the right keys.
@@ -205,9 +205,9 @@ Edit the files above and rebuild instead of editing them by hand.
 
 ## Where the songs came from
 
-Songs 27–56 come from the selected CSI song sheets. CSI 6 and 29 share book entry 30. CSI 59 uses the existing arrangement in book entry 22. You can search for a CSI number to open its song. A song file can carry several references, as in `{meta: csi 6 29}`.
+Songs 27–56 come from the selected CSI song sheets. CSI 6 and 29 share book entry 42. CSI 59 uses the existing arrangement in book entry 22. You can search for a CSI number to open its song. A song file can carry several references, as in `{meta: csi 6 29}`.
 
-CSI 10 and 25 are lyrics-only. The other CSI arrangements cite their music source in the song file. Arrangement notes are kept in source comments. Where a matching publication or performance was found, the song file links it in a `# Lyric comparison` comment. Readings that still need confirmation are marked `# Scan check`.
+Book songs 36, 45 and 49 (CSI 25, 10 and 18) have lyrics only. The [CSI chord check](CSI-chord-check.md) lists the passages checked, the suggested capos and the changes that still need confirmation. The other CSI arrangements cite their music source in the song file. Arrangement notes are kept in source comments. Where a matching publication or performance was found, the song file links it in a `# Lyric comparison` comment. Readings that still need confirmation are marked `# Scan check`.
 
 Songs 1–26 come from the Google Doc "Spiritual Songs", a two column document with 26 numbered songs.
 The lyrics were copied by a script from the doc's text export, not retyped, and are kept as written, including spellings.

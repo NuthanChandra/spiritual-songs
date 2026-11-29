@@ -3,13 +3,15 @@
 # Lyric comparison: https://www.youtube.com/watch?v=lpk8XNUS8_g
 # Arrangement: Recording-based arrangement · approximate changes
 {key: B}
+{capo: 4}
+# G shapes at fret 4 sound in B.
 # Chord source: https://www.youtube.com/watch?v=lpk8XNUS8_g
-# The lyrical video has a B–E–C#m–F# phrase around 0:32–0:42. Chords were estimated from harmonic changes. Word placement and verse accompaniment are approximate.
+# The first line changes to E and C#m at 0:36 and 0:38. The first lines of verses 2 and 3 return through E and F# to B.
 
 {start_of_chorus}
-[B]ಸ್ತುತಿಸಿ ಯೆಹೋವನ [E]ಹಾಡಿರಿ ಕೀರ್ತನೆಯ
-[C#m]ನಿತ್ಯ ಕಾಲದೊಳ್ [F#]ಆತಗೆ
-[F#]ಹಲ್ಲೇಲೂಯ [B]ಹಾಡುವೆವು
+[B]ಸ್ತುತಿಸಿ ಯೆಹೋ[E]ವನ ಹಾಡಿ[C#m]ರಿ ಕೀರ್ತನೆ[F#]ಯ
+[G#m]ನಿತ್ಯ ಕಾಲದೊಳ್ ಆತ[E]ಗೆ
+ಹಲ್ಲೇ[D#m]ಲೂಯ ಹಾಡು[F#]ವೆ[B]ವು
 {end_of_chorus}
 
 {start_of_verse}
@@ -19,13 +21,13 @@
 {chorus: ಸ್ತುತಿಸಿ}
 
 {start_of_verse}
-[B]ದೇವಾಧಿ ದೇವಾ [E]ನಿನ್ನಾತ್ಮ ಕೊಟ್ಟು [C#m]ನಮ್ಮ ನಂಬಿಕೆ [F#]ಹೆಚ್ಚಿಸು
+[B]ದೇವಾಧಿ ದೇವಾ [E]ನಿನ್ನಾತ್ಮ ಕೊಟ್ಟು [F#]ನಮ್ಮ ನಂಬಿಕೆ [B]ಹೆಚ್ಚಿಸು
 [G#m]ಐಕ್ಯದಿ ನಮ್ಮೆಲ್ಲರನ್ನು [E]ನಿನ್ನ ಹತ್ರ ಸೇರಿಸು [F#]ಸ್ತುತಿಯು [B]ನಿಂಗಾಗಲಿ
 {end_of_verse}
 {chorus: ಸ್ತುತಿಸಿ}
 
 {start_of_verse}
-[B]ಪರಿಶುದ್ಧ ಆತ್ಮ [E]ನಮ್ಮೊಂದಿಗಿದ್ದು ನಮ್ಮ [C#m]ಭಕ್ತಿಯ [F#]ಹೆಚ್ಚಿಸು
+[B]ಪರಿಶುದ್ಧ ಆತ್ಮ [E]ನಮ್ಮೊಂದಿಗಿದ್ದು ನ[F#]ಮ್ಮ ಭಕ್ತಿಯ ಹೆಚ್ಚಿ[B]ಸು
 [G#m]ನಮ್ಮ ಜೀವಿತದಲ್ಲಿ [E]ಜ್ಞಾನ ದಯಪಾಲಿಸು [F#]ಸ್ತೋತ್ರ [B]ನಿಂಗಾಗಲಿ
 {end_of_verse}
 {chorus: ಸ್ತುತಿಸಿ}

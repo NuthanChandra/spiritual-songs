@@ -2,13 +2,16 @@
 {meta: csi 2}
 # Lyric comparison: https://waytochurch.com/lyrics/song/19853/Aradhane-nayake-nine
 {key: Dm}
+{capo: 5}
+# Am shapes at fret 5 sound in Dm.
 # Chord source: https://kannadachristianchords.blogspot.com/2012/10/normal-0-false-false-false-en-us-x-none.html
 # Romanised Kannada chart. The second stanza follows the first stanza’s melody.
+# The Kannada chart puts Bb before the final Dm in verse 1. Verse 2 has no printed chords in that source. Its accompaniment is approximate.
 
 {start_of_chorus}
 [Dm]ಆರಾಧನೆ ನಾಯಕ [C]ನೀನೆ ಆರಾಧನೆ ಯೋಗ್ಯನು [Dm]ನೀನೆ
 [Dm]ಆರಾಧನೆ ಯಜಮಾನ [C]ನೀನೇ ಆರಾಧನೆ ಅರಸನು [Dm]ನೀನೇ
-[F]ಆಯುಷ್ಕಾಲ[C]ವೆಲ್ಲಾ [Am]ನಿನ್ನನ್ನೇ [Dm]ಆರಾಧಿಸುವೆ (2)
+[F]ಆಯುಷ್ಕಾಲ[C]ವೆಲ್ಲಾ [Am]ನಿನ್ನನ್ನೇ [Bb]ಆರಾಧಿಸು[Dm]ವೆ (2)
 {end_of_chorus}
 
 {start_of_verse}

@@ -2,12 +2,15 @@
 {meta: csi 4}
 # Lyric comparison: https://pioneermissionarychurch.wordpress.com/kannada-songs/
 {key: Fm}
+{capo: 1}
+# Em shapes at fret 1 sound in Fm.
 # Chord source: https://chordalayam.com/abrahamana-devare-fm/
 # Chordalayam Kannada chart, including the movement through Db and Eb at the end of each phrase.
+# The chart groups Db/Eb/Fm on the last word of the first three calls. The CSI text adds two words before it. The divisions within the held word are approximate.
 
-[Fm]ಅಬ್ರಹಾಮನ ದೇವರೆ [Eb]ನಿನಗೆ [Db]ನಾ [Eb]ಮಾಡ್ವೆ [Fm]ಆರಾಧನೆ
-[Fm]ಇಸಾಕನ ದೇವರೆ [Eb]ನಿನಗೆ [Db]ನಾ [Eb]ಮಾಡ್ವೆ [Fm]ಆರಾಧನೆ
-[Ab]ಯಾಕೋಬನ [Eb]ದೇವರೆ [Ab]ನಿನಗೆ [Db]ನಾ [Eb]ಮಾಡ್ವೆ [Fm]ಆರಾಧನೆ
+[Fm]ಅಬ್ರಹಾಮನ ದೇವರೆ [Eb]ನಿನಗೆ ನಾ ಮಾಡ್ವೆ [Db]ಆ[Eb]ರಾಧ[Fm]ನೆ
+[Fm]ಇಸಾಕನ ದೇವರೆ [Eb]ನಿನಗೆ ನಾ ಮಾಡ್ವೆ [Db]ಆ[Eb]ರಾಧ[Fm]ನೆ
+[Ab]ಯಾಕೋಬನ [Eb]ದೇವರೆ [Ab]ನಿನಗೆ ನಾ ಮಾಡ್ವೆ [Db]ಆ[Eb]ರಾಧ[Fm]ನೆ
 [Ab]ತಂದೆ ಮಗನಿಗೆ [Eb]ಪವಿತ್ರಾತ್ಮನಿಗೆ [Db]ನಾ [Eb]ಮಾಡ್ವೆ [Fm]ಆರಾಧನೆ (2)
 [Fm]ಆರಾಧನೆ.[Eb].....[Db]....[Eb]ಆರಾ[Fm]ಧನೆ............... (2)
 
