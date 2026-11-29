@@ -283,7 +283,9 @@ main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 3.5rem; }
 /* ---- paper ---- */
 @page {
   size: A4;
-  margin: 15mm 14mm 18mm;
+  /* Reserve space for the songs inside the page, leaving no margin for a browser header. */
+  margin: 0 14mm 18mm;
+  padding-top: 15mm;
   @bottom-center { content: counter(page); color: #777; font: 9pt sans-serif; }
 }
 @media print {
