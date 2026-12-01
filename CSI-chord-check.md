@@ -6,7 +6,7 @@ For recording-based entries, I compared chord recognition from the audio with a 
 
 | Book | Key and capo | What the source supports | What still needs checking |
 |---|---|---|---|
-| 27 | Dm · Am shapes, capo 5 | The opening instrumental Dm–B♭–F–C figure is identifiable around 0:09. [Source](https://chordu.com/chords-tabs-jeevisuva-devarannu-kannada-christian-song-id_wUdUy-jaBH8) | The vocal timing could not be matched reliably. All chord positions over the lyrics remain provisional. |
+| 27 | Dm · Am shapes, capo 5 | Chords from Chord Helper on the recording, placed on the words by ear while playing it along. The verses go Dm–C–B♭–A and the Ebinezer chorus Dm–B♭–F–C–Am. [Source](https://www.youtube.com/watch?v=wUdUy-jaBH8) | The words of the sung opening at 0:49 could not be made out. |
 | 28 | B · G shapes, capo 4 | Reworked all three chorus lines against the captioned recording at 0:33–0:49. Corrected the E–F♯–B movement in verses 2 and 3. [Source](https://www.youtube.com/watch?v=lpk8XNUS8_g) | Verse 1, the second lines of verses 2 and 3, and the held endings need confirmation. |
 | 29 | Em | Corrected changes on the last stanza’s two lines around 4:14 and 4:33. [Source](https://chordu.com/chords-tabs-sthuthigu-mahimege-pathra-neene-kannada-worship-song-id_Yg6_ElBWW_A) | The four repeated worship calls and earlier stanzas retain estimated placements. |
 | 30 | F#m · Em shapes, capo 2 | Corrected the harmony on *nannalli* in the chorus and on *Shamma* in verse 1. [Source](https://chordu.com/chords-tabs-ಆಕಾಶದಲ್ಲಿ-ಭೂಮಿಯಲ್ಲಿ-ಇರುವವರು-akashadalli-bhoomiyali-heruvavau-kannada-christian-worship-song-id_lmzsYcXrNfs) | The remaining lines retain estimated placements. |
