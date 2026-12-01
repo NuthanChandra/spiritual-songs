@@ -6,12 +6,14 @@
 {capo: 6}
 # Am shapes at fret 6 sound in Ebm.
 # Chord source: https://www.youtube.com/watch?v=aAW_6coJ5Vo
-# The captions and two pitch-adjusted audio checks place B, Abm and Db in the third refrain line at 1:08–1:11. Chordify estimates the tuning of this video at A=428.7 Hz. The book uses its nominal Eb minor key.
+# Chord Helper draft from this recording. It measures 48 cents flat (about A=428 Hz); the chords were identified after pitch correction and placed against the original vocal.
+# The refrain opens the recording, returns after verse 1, and closes verse 2. The two questions are sung together; the separate printed lines keep their earlier placements.
+# Verse 1 retains its earlier opening pair: the first match spanned about two phrases, and the second line had no reliable match.
 # Chord comparison: https://chordify.net/chords/kalavu-sagaravagali-kaalavu-sagaravagali-kannada-christian-song-jesus-songs-abraham-barma
 
 {start_of_chorus}
-[Ebm]ಕಾಲವು [Gb]ಸಾಗರವಾ[Abm]ದ[Ebm]ಲ್ಲಿ
-[Ebm]ನನ್ನಯ [Gb]ನೆನಪು ಬಂದ[Ebm]ಲ್ಲಿ
+[Ebm]ಕಾಲವು [Gb]ಸಾಗರ[Abm]ವಾದ[Ebm]ಲ್ಲಿ
+[Ebm]ನನ್ನಯ [Gb]ನೆನಪು [Abm]ಬಂದ[Ebm]ಲ್ಲಿ
 [Ebm]ನೀ ನನ್ನ [B]ಬಳಿಗೆ [Abm]ಬರು[Db]ವೆಯಾ..?
 [Db]ನೀ ನನ್ನ ಮರೆತೆ[Ebm]ಯಾ..?
 {end_of_chorus}
@@ -19,15 +21,15 @@
 {start_of_verse}
 [Ebm]ಕಷ್ಟದ ಕಡಲಲ್ಲಿ [Gb]ಮುಳುಗಿ ಮಗನೇ,
 [Gb]ನನ್ನಿಂದ ನೀ [Ebm]ದೂರ ಹೋದೆಯಾ..? (2)
-[Abm]ಅಭಯವ ನೀಡಲು [Gb]ದಾರಿಯ ತೋರಲು
-[Db]ಹತ್ತಿರಕೆ ನೀ [Ebm]ಬಾರೆಯಾ..? (2)
-[Ebm]ನೀ ನನ್ನ [Gb]ಬಳಿಗೆ ಬರುವೆಯಾ..? [Db]ನೀ ನನ್ನ [Ebm]ಮರೆತೆಯಾ..? (2)
+[Ab]ಅಭಯವ ನೀಡಲು ದಾರಿಯ ತೋರಲು
+[Db]ಹತ್ತಿರಕೆ ನೀ ಬಾರೆ[Ebm]ಯಾ..? (2)
+[Ebm]ನೀ ನನ್ನ [B]ಬಳಿಗೆ [Abm]ಬರುವೆ[Db]ಯಾ..? ನೀ ನನ್ನ ಮರೆತೆ[Ebm]ಯಾ..? (2)
 {end_of_verse}
 
 {start_of_verse}
-[Ebm]ಲೋಕದ ಕಡಲಲ್ಲಿ [Gb]ಮುಳುಗಿ ಮಗನೇ
-[Gb]ಆತ್ಮದ ಜ್ಯೋತಿಯ [Ebm]ನೀ ನಂದಿಸಿ (2)
-[Abm]ಮರೆತೆಯಾ ಮನುಜ [Gb]ನಿನಗಾಗಿಯೇ
+[Ebm]ಲೋಕದ [Gb]ಕಡಲಲ್ಲಿ [Ab]ಮುಳುಗಿ ಮಗನೇ
+[Db]ಆತ್ಮದ [Gb]ಜ್ಯೋತಿಯ [Ebm]ನೀ ನಂದಿಸಿ (2)
+[Ab]ಮರೆತೆಯಾ ಮನುಜ ನಿನಗಾಗಿಯೇ
 [Db]ಶಿಲುಬೇಲಿ ಬಲಿಯಾದೆ [Ebm]ನಾ (2)
-[Ebm]ನೀ ನನ್ನ [Gb]ಬಳಿಗೆ ಬರುವೆಯಾ..? [Db]ನೀ ನನ್ನ [Ebm]ಮರೆತೆಯಾ..?
+[Ebm]ನೀ ನನ್ನ [B]ಬಳಿಗೆ [Abm]ಬರುವೆ[Db]ಯಾ..? ನೀ ನನ್ನ ಮರೆತೆ[Ebm]ಯಾ..?
 {end_of_verse}

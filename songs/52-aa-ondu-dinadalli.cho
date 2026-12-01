@@ -6,28 +6,29 @@
 {capo: 1}
 # Am shapes at fret 1 sound in Bbm.
 # Chord source: https://www.youtube.com/watch?v=d5MxGbiM1A0
-# Verse 2 was checked around 2:40–2:49 and the last line of verse 3 at 3:59–4:04. The decoration on the held final syllables is uncertain.
+# Chord Helper play-along draft. The opening line is heard twice. Each verse is sung twice, then the chorus returns; the song closes with two choruses.
+# The chorus progressions agree across all hearings. The last chord on the second line of verse 2 split between Ebm and Bbm at 2:44 and 2:58.
 # Chord comparison: https://chordu.com/chords-tabs-𝐀𝐚-𝐎𝐧𝐝𝐮-𝐃𝐢𝐧𝐚𝐝𝐚𝐥𝐥𝐢-ಆ-ಒಂದು-ದಿನದಲ್ಲಿ-ಆ-ಒಂದು-ಬೆಳಕಿನಲ್ಲಿ-𝐊𝐚𝐧𝐧𝐚𝐝𝐚-𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬-𝐒𝐨𝐧𝐠-ಕ್ರಿಸ್ಮಸ್-ಹಾಡು-id_d5MxGbiM1A0
 
 {start_of_chorus}
-[Bbm]ಆ ಒಂದು ದಿನದಲ್ಲಿ [Ebm]ಆ ಒಂದು ಬೆಳಕಿನಲ್ಲಿ
-[F]ಬೆತ್ಲೇಹೇಮಿನಲ್ಲಿ [Bbm]ಜನಿಸಿದನು (2)
+[Bbm]ಆ ಒಂದು ದಿನದ[Ebm]ಲ್ಲಿ [Ab]ಆ ಒಂದು ಬೆಳಕಿನ[Db]ಲ್ಲಿ
+[Gb]ಬೆತ್ಲೇಹೇಮಿನ[Ebm]ಲ್ಲಿ [Cdim]ಜ[F]ನಿಸಿದ[Bbm]ನು (2)
 {end_of_chorus}
 
 {start_of_verse}
-[Bbm]ಆ ರಾತ್ರಿಯಲ್ಲಿ [Ebm]ಕುರುಬರು ಹೊಲದಲ್ಲಿ
-[Ab]ಹಿಂಡು ಕಾಯುವಾಗ [F]ತಂದ [Bbm]ವಾರ್ತೆಯ (2)
+[Bbm]ಆ ರಾತ್ರಿಯ[Gb]ಲ್ಲಿ ಕುರುಬ[Fm]ರು ಹೊಲ[Ebm]ದಲ್ಲಿ
+[Ab]ಹಿಂಡು ಕಾಯು[Db]ವಾ[F]ಗ ತಂದ ವಾರ್ತೆ[Ebm]ಯ (2)
 {end_of_verse}
 {chorus: ಆ ಒಂದು}
 
 {start_of_verse}
-[Bbm]ಹಾಡುತ್ತಾ ದೂತರು [Gb]ಜಗ[Fm]ಕ್ಕೆಲ್ಲಾ ಸಾ[Ebm]ರಿದರು
-[Ab]ಯೇಸುವಿ[Db]ನ ಆ [F]ಜನನ ವಾರ್ತೆಯಾ (2)
+[Bbm]ಹಾಡುತ್ತಾ ದೂತ[Gb]ರು ಜಗ[Fm]ಕ್ಕೆಲ್ಲಾ [Ebm]ಸಾರಿದ[Ab]ರು
+[Ab]ಯೇಸುವಿನ [Db]ಆ [F]ಜನನ ವಾರ್ತೆ[Ebm]ಯಾ (2)
 {end_of_verse}
 {chorus: ಆ ಒಂದು}
 
 {start_of_verse}
-[Bbm]ಬನ್ನಿರಿ ಎಲ್ಲರೂ [Ebm]ಗೋದಲಿಯ ಬಳಿಗೆ
-[Ab]ಯೇಸುವನ್ನು [Db]ನೋಡಿ [F]ಸಂತೋಷಿಸುವಾ.. (2)
+[Bbm]ಬನ್ನಿರಿ ಎಲ್ಲ[Gb]ರೂ ಗೋ[Fm]ದಲಿಯ [Ebm]ಬಳಿ[Ab]ಗೆ
+[Ab]ಯೇಸುವನ್ನು [Db]ನೋ[F]ಡಿ ಸಂತೋಷಿಸು[Ebm]ವಾ.. (2)
 {end_of_verse}
 {chorus: ಆ ಒಂದು}

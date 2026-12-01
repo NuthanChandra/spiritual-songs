@@ -4,21 +4,24 @@
 # Arrangement: Recording-based arrangement · approximate changes
 {key: C}
 # Chord source: https://www.youtube.com/watch?v=V4oi6Y_PtKk
-# The returning chorus at 0:44–0:55 adds Em, Bb and F. In verse 1 the word hasidavanu moves to F near 2:17.
+# Chord Helper draft from Grace EFG’s recording. The chorus opens the song and returns after each verse.
+# The opening chord sequence matched three of five hearings; placements varied by up to four syllables.
+# Verse 1’s first two lines each split one hearing to one. Its closing line and verse 2’s second line each matched once.
+# Verse 2’s closing line keeps the earlier chords, so the two printed verse endings differ. Listen between 3:49 and the returning chorus at 3:59.
 
 {start_of_chorus}
-[C]ಭೂಮಿ ಆಕಾ[Em]ಶವು [Bb]ಸಾಗರ ಸೂರ್ಯ [F]ಚಂದ್ರರು [C]ಗಗನದ ತಾರೆಗಳು
+[C]ಭೂಮಿ ಆಕಾಶ[Em]ವು ಸಾಗರ [F]ಸೂರ್ಯ ಚಂದ್ರರು [C]ಗಗನದ ತಾರೆಗಳು
 [G]ನಿನ್ನ ಪ್ರೀತಿ ಸಾರಿ ಹೇಳ್ವ[C]ವು (2)
 {end_of_chorus}
 
 {start_of_verse}
 [C]ಆಕಾಶವನ್ನು ಜ್ಞಾನದಿಂದಲೂ [F]ನಿರ್ಮಿಸಿದವ ನೀನಲ್ಲವೋ?
-[C]ಭೂಮಿಯನ್ನು ಕರುಣೆಯಿಂದಲೂ ಹಾ[F]ಸಿದವನು ನೀನಲ್ಲವೋ?
-[F]ನಿನ್ನ [G]ಕೃಪೆ [C]ಅಮೋಘವಾದದ್ದು
+[G]ಭೂಮಿಯನ್ನು [C]ಕರುಣೆಯಿಂದಲೂ [F]ಹಾಸಿದವನು ನೀನಲ್ಲವೋ?
+[G]ನಿನ್ನ ಕೃಪೆ ಅಮೋಘವಾದ[C]ದ್ದು
 {end_of_verse}
 
 {start_of_verse}
 [C]ಸೃಷ್ಟಿಯನ್ನು ನೋಡುವಾಗಲೂ [F]ಅನುಭವಿಸಿ ತಿಳಿಯುವಾಗಲೂ
-[C]ಹೃದಯದಿಂದ ಸ್ತೋತ್ರ [F]ಮಾಡುವೆನು ಹಲ್ಲೆಲೂಯ [G]ಹಾಡುವೆನು
+[C]ಹೃದಯದಿಂದ [G]ಸ್ತೋತ್ರ ಮಾಡುವೆ[C]ನು [G]ಹಲ್ಲೆಲೂಯ ಹಾಡುವೆ[C]ನು
 [F]ನಿನ್ನ [G]ಕೃಪೆ [C]ಅಮೋಘವಾದದ್ದು
 {end_of_verse}

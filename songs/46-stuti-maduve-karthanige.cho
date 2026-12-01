@@ -6,27 +6,30 @@
 {capo: 5}
 # Am shapes at fret 5 sound in Dm.
 # Chord source: https://www.youtube.com/watch?v=3by05v7_pc4
-# The return at 6:45 holds Dm until Bb around 6:55. The third verse holds Dm across its first line at 5:53–6:02.
+# Chord Helper placed these changes against the linked recording. Play along to check this draft.
+# The opening line returns after each of the three verses. All three verse 3 lines had matching placements on two passes.
+# Check verse 2’s opening at 3:44 and 3:54. Its extra match at 0:07 falls before the opening chorus.
+# The two lines of verse 1 and the last two lines of verse 2 each had two different readings.
 
 {start_of_chorus}
-[Dm]ಸ್ತುತಿ ಮಾಡುವೆ ಕರ್ತನಿಗೆ ಅದ್ಭುತ ರಕ್ಷಕಗೆ [Bb]ಜೀವಾಂತ್ಯ ದಿನವೆಲ್ಲ [Dm]ಯೇಸುವಿಗೊಬ್ಬರಿಗೆ (2)
-[Dm]ನನ್ನ ಮನದಲ್ಲಿ [F]ನಿನ್ನ ಮಾತು [Am]ನನ್ನ ಬಾಯಲ್ಲಿ [Bb]ನಿನ್ನ ಹಾಡು (2)
+[Dm]ಸ್ತುತಿ ಮಾಡುವೆ ಕರ್ತನಿಗೆ ಅದ್ಭುತ ರಕ್ಷಕಗೆ [Bb]ಜೀವಾಂತ್ಯ ದಿನವೆ[Dm]ಲ್ಲ ಯೇಸುವಿಗೊಬ್ಬರಿಗೆ (2)
+[Dm]ನನ್ನ ಮನದಲ್ಲಿ ನಿನ್ನ ಮಾತು ನನ್ನ ಬಾಯಲ್ಲಿ ನಿನ್ನ ಹಾಡು (2)
 {end_of_chorus}
 
 {start_of_verse}
-[F]ಸಾರುವೆ ಸುವಾರ್ತೆಯನ್ನು [Am]ಎಲ್ಲಾ [Bb]ಜನಗಳಿಗೆ (2)
-[Bb]ಆಶೀರ್ವದಿಸು [A]ನಿನ್ನ [Dm]ನಂಬುವವರಿಗೆ (2)
+[Dm]ಸಾರುವೆ ಸುವಾರ್ತೆಯ[Bb]ನ್ನು [Dm]ಎಲ್ಲಾ ಜನಗಳಿ[Bb]ಗೆ (2)
+[Dm]ಆಶೀರ್ವದಿಸು ನಿನ್ನ ನಂಬುವವರಿಗೆ (2)
 {end_of_verse}
 {chorus: ಸ್ತುತಿ...}
 
 {start_of_verse}
-[Dm]ನಿನ್ನ ವಾಕ್ಯದಂತೆ [F]ನಡೆಯುವೆ ನಾ [Am]ನಿನ್ನ ಆತ್ಮದಿ [Bb]ತುಂಬಿಸು ನನ್ನ (2)
-[F]ಪರಿಶುದ್ಧ ಆತ್ಮದಿಂದ [Am]ಸಾರುವೆ [Bb]ಸುವಾರ್ತೆಯನ್ನು (2)
-[Bb]ಅಭಿಷೇಕಿಸು [A]ನಿನ್ನ [Dm]ನಂಬುವವರನ್ನು (2)
+[Dm]ನಿನ್ನ ವಾಕ್ಯದಂತೆ ನಡೆಯುವೆ ನಾ ನಿನ್ನ ಆತ್ಮದಿ ತುಂಬಿಸು ನನ್ನ (2)
+[Dm]ಪರಿಶುದ್ಧ ಆತ್ಮದಿಂ[Bb]ದ [Dm]ಸಾರುವೆ ಸುವಾರ್ತೆಯ[Bb]ನ್ನು (2)
+[Dm]ಅಭಿಷೇಕಿಸು ನಿನ್ನ ನಂಬುವವರನ್ನು (2)
 {end_of_verse}
 
 {start_of_verse}
 [Dm]ನಿನ್ನ ನಾಮವೆ ಮಹಿಮೆ ಹೊಂದಲಿ ನಿನ್ನ ರಾಜ್ಯಕ್ಕೆ ಎಲ್ಲರು ಬರಲಿ (2)
-[F]ಎಲ್ಲಾ ಜಾತಿ [Am]ಜನ ನಿನ್ನನ್ನು ಸ್ತುತಿ [Bb]ಮಾಡಲಿ (2)
-[Bb]ನಿನ್ನ ಬೆಳಕಲ್ಲಿ [A]ಎಲ್ಲರೂ [Dm]ನಡೆಯಲಿ (2)
+[Dm]ಎಲ್ಲಾ ಜಾತಿ ಜ[F]ನ [Bb]ನಿ[Dm]ನ್ನನ್ನು ಸ್ತುತಿ ಮಾಡ[Bb]ಲಿ (2)
+[Dm]ನಿನ್ನ ಬೆಳಕಲ್ಲಿ ಎಲ್ಲರೂ ನಡೆಯಲಿ (2)
 {end_of_verse}

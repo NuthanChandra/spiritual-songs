@@ -4,29 +4,31 @@
 # Arrangement: Recording-based arrangement · approximate changes
 {key: D}
 # Chord source: https://www.youtube.com/watch?v=oE_OPqQ2ZE0
-# The opening two lines follow the BPC Udupi vocal at 0:19–0:42. The E major on darushanakkagi is audible at 0:23. The later verses still need a word-aligned chart.
-# Chord comparison: https://chordify.net/chords/priya-yesuve-ninna-darusanakkagi-kannada-christian-song-bpc-udupi
+# Chord Helper placed these changes against the BPC Udupi recording. Play along to check this draft.
+# The opening leads to the Aaradhane refrain. The three verses follow in order, with the refrain between verses and at the end.
+# At 0:23 the draft uses A (the recording analysis gives A over E). The previous chart had E major there.
+# The Aaradhane refrain keeps its previous chords because only two of nine placements agreed.
 
 {start_of_chorus}
-[D]ಪ್ರಿಯ ಯೇಸುವೆ ನಿನ್ನ [E]ದರುಶನ[A]ಕ್ಕಾಗಿ [G]ಬರುವೆ ಸನ್ನಿಧಿ[A]ಗೆ ಆರಾ[G]ಧನೆ ಸ್ತುತಿ [D]ಸ್ತೋತ್ರವು
+[D]ಪ್ರಿಯ ಯೇಸುವೆ ನಿನ್ನ [A]ದರುಶನಕ್ಕಾ[G]ಗಿ ಬರುವೆ ಸನ್ನಿಧಿ[A]ಗೆ ಆ[G]ರಾಧನೆ ಸ್ತುತಿ [D]ಸ್ತೋತ್ರವು
 [A]ದೇವನೆ ಸಲ್ಲಿಸು[D]ವೆ
 [D]ಆರಾಧನೆ [A]ಆರಾಧನೆ [Bm]ಆರಾಧನೆ [G]ಆರಾಧನೆ [D]ಪ್ರಿಯ [A]ಯೇಸು ರಾಜನಿ[D]ಗೆ ಪವಿ[A]ತ್ರಾತ್ಮ ದೇವರಿ[D]ಗೆ
 {end_of_chorus}
 
 {start_of_verse}
-[D]ಈ ದಿನದ ಪ್ರತಿಯೊಂದು [A]ಕ್ಷಣವೂ ನಿನ್ನ [Bm]ನೆನಪಲ್ಲೇ ಕಳೆಯಬೇಕು
-[G]ನನ್ನ ಬಾಯ ಮಾತು ಎಲ್ಲಾ [A]ನೊಂದ ಮನವನ್ನು [D]ಸಂತೈಸಬೇಕು
+[D]ಈ ದಿನದ ಪ್ರತಿಯೊಂದು ಕ್ಷ[G]ಣವೂ ನಿನ್ನ ನೆನಪ[A]ಲ್ಲೇ ಕಳೆಯ[D]ಬೇಕು
+[D]ನನ್ನ [G]ಬಾಯ ಮಾತು [A]ಎಲ್ಲಾ ನೊಂದ ಮನವನ್ನು ಸಂತೈಸ[D]ಬೇಕು
 {end_of_verse}
 {chorus: ಆರಾಧನೆ}
 
 {start_of_verse}
-[D]ಶುಭ ಸಂದೇಶ ಭಾರ [A]ಒಂದೇ ನನ್ನ [Bm]ಮೇಲಿನ ಹೊರೆಯಾಗಿರಲಿ
-[G]ನನ್ನ ನಾಡ ಮೂಲೆಮೂಲೆಗೂ [A]ನಿನ್ನ ನಾಮ [D]ಕೇಳಿಸಲಿ
+[D]ಶುಭ ಸಂದೇಶ ಭಾರ ಒಂ[G]ದೇ ನನ್ನ ಮೇಲಿನ ಹೊರೆಯಾ[D]ಗಿರಲಿ
+[D]ನನ್ನ [G]ನಾಡ ಮೂಲೆ[A]ಮೂಲೆಗೂ ನಿನ್ನ ನಾಮ ಕೇಳಿಸ[D]ಲಿ
 {end_of_verse}
 {chorus: ಆರಾಧನೆ}
 
 {start_of_verse}
-[D]ನಿನ್ನ ಆಸೆ ಬಯಕೆ [A]ಎಲ್ಲಾ ನನ್ನ [Bm]ಹೃದಯದ ಮಿಡಿತವಾಗಲಿ
-[G]ನನ್ನ ಜೀವ ಕಾಲವೆಲ್ಲಾ [A]ಜಪವೀರನೆಂದೇ [D]ಇರಲಿ
+[D]ನಿನ್ನ ಆಸೆ ಬಯಕೆ [G]ಎಲ್ಲಾ ನನ್ನ ಹೃದಯದ [A]ಮಿಡಿತ[D]ವಾಗಲಿ
+[D]ನನ್ನ [G]ಜೀವ ಕಾಲ[A]ವೆಲ್ಲಾ ಜಪವೀರನೆಂದೇ ಇರ[D]ಲಿ
 {end_of_verse}
 {chorus: ಆರಾಧನೆ}

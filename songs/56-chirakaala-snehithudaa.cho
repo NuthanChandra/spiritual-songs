@@ -5,10 +5,10 @@
 {capo: 2}
 # Em shapes at fret 2 sound in F#m.
 # Arrangement: Telugu lyric-video accompaniment.
-# Chord source: https://chordu.com/chords-tabs-chirakala-snehithuda-lyrics-id_2Vf-Bni03yw
-# Recording: https://www.youtube.com/watch?v=2Vf-Bni03yw
-# The first refrain ends in A. Its repeat returns through G# and C# to F#m. The verse moves to F# major on its last line (3:27 in verse 2).
-# The first line and held syllables have approximate placement.
+# Chord source: https://www.youtube.com/watch?v=2Vf-Bni03yw
+# Chord Helper draft from this recording. Play it along, especially the refrain at 2:39.
+# Sung order found: opening line twice, verse 1 with its last line repeated, refrain, verses 2 and 3 twice each, opening line twice.
+# Chorus lines 2–5 kept their earlier chords. Verse 3 line 2 opens on F#m in one hearing and F# in the other.
 
 {start_of_chorus}
 [F#m]ಚಿರಕಾಲ ಸ್ನೇಹಿತು[C#]ಡಾ ನಾ ಹೃದಯಾನ ಸನ್ನಿಹಿತು[F#m]ಡಾ
@@ -16,26 +16,26 @@
 [C#]ನೀ [Bm]ಸ್ನೇಹಂ [C#]ಚಾಲಯ್ಯ
 [F#m]ನಾ ನೀಡ ನೀವಯ್ಯ
 [C#]ಪ್ರಿಯ ಪ್ರಭುವಾ ಯೇಸಯ್ಯ
-[F#m]ಚಿರಕಾಲ [Bm]ಸ್ನೇಹಂ ಇದಿ ನಾ ಯೇಸು ನೀ [A]ಸ್ನೇಹಂ
+[A]ಚಿರ[F#m]ಕಾಲ [Bm]ಸ್ನೇ[G#m]ಹಂ ಇದಿ [C#]ನಾ ಯೇಸು ನೀ [F#m]ಸ್ನೇಹಂ
 {end_of_chorus}
 
 {start_of_verse}
 [F#m]ಬಂಧುವುಲು [D]ವೆಲಿವೇಸಿನಾ
-[F#m]ವೆಲಿವೇಯನಿ ನೀ [C#]ಸ್ನೇಹಂ
-[F#]ಲೋಕನಾ ಲೇನಟ್ಟಿ [B]ಓ ದಿವ್ಯ ಸ್ನೇಹಂ [E]ನಾ ಯೇಸು ನೀ ಸ್ನೇ[F#m]ಹಂ
+[F#m]ವೆಲಿವೇಯನಿ ನೀ ಸ್ನೇ[C#]ಹಂ
+[F#]ಲೋಕನಾ ಲೇನಟ್ಟಿ [B]ಓ ದಿವ್ಯ ಸ್ನೇಹಂ [E]ನಾ ಯೇಸು ನೀ [F#m]ಸ್ನೇಹಂ
 {end_of_verse}
 {chorus: ಚಿರಕಾಲ ಸ್ನೇಹಂ}
 
 {start_of_verse}
 [F#m]ಕಷ್ಟಾಲಲೋ [D]ಕನ್ನೀಳ್ಳಲೋ
-[F#m]ನನು ಮೋಯು ನೀ [C#]ಸ್ನೇಹಂ
-[F#]ನನು ಧೈರ್ಯಪರಚಿ [B]ಆದರಣ ಕಲಿಗಿಂಚು [E]ನಾ ಯೇಸು ನೀ ಸ್ನೇ[F#m]ಹಂ
+[F#m]ನನು ಮೋಯು ನೀ ಸ್ನೇ[C#]ಹಂ
+[F#]ನನು ಧೈರ್ಯಪರಚಿ [B]ಆದರಣ ಕಲಿಗಿಂಚು [E]ನಾ ಯೇಸು ನೀ [F#m]ಸ್ನೇಹಂ
 {end_of_verse}
 {chorus: ಚಿರಕಾಲ ಸ್ನೇಹಂ}
 
 {start_of_verse}
 [F#m]ನಿಜಮೈನದಿ [D]ವಿಡುವನಿದಿ
 [F#m]ಪ್ರೇಮಿಂಚು ನೀ ಸ್ನೇ[C#]ಹಂ
-[F#]ಕಲ್ವರಿಲೋ ಜೂಪಿನ [B]ಆ ಸಿಲುವ ಸ್ನೇಹಂ [E]ನಾ ಯೇಸು ನೀ ಸ್ನೇ[F#m]ಹಂ
+[F#]ಕಲ್ವರಿಲೋ ಜೂಪಿನ [B]ಆ ಸಿಲುವ ಸ್ನೇಹಂ [E]ನಾ ಯೇಸು ನೀ [F#m]ಸ್ನೇಹಂ
 {end_of_verse}
 {chorus: ಚಿರಕಾಲ ಸ್ನೇಹಂ}

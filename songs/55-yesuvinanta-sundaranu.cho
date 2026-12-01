@@ -1,22 +1,22 @@
 {title: ಯೇಸುವಿನಂತ ಸುಂದರನು ಯಾರನ್ನೂ ಭೂಮಿಯಲ್ಲಿ ಈ ವರೆಗೆ ಕಂಡಿದ್ದಿಲ್ಲ ಕಾಣುವುದೂ ಇಲ್ಲ}
 {meta: csi 64}
 # Lyric comparison: https://tamilchristiansongs.in/tamil/chords/yesuvai-pol-alakullor/
-{key: F}
+{key: Dm}
 {capo: 5}
-# C shapes at fret 5 sound in F.
-# Arrangement: Adapted chord chart
-# Chord source: https://tamilchristiansongs.in/tamil/chords/yesuvai-pol-alakullor/
-# Tamil chart. The chorus about the jewel and the two printed stanzas match. Chord placement follows the Kannada words.
-# The source changes to Dm on the final syllable of the corresponding word for “on earth”.
+# Am shapes at fret 5 sound in Dm.
+# Arrangement: Recording-based draft. Play along to check the placements.
+# Chord source: https://www.youtube.com/watch?v=6YtHMwL75nQ
+# The chorus begins at 0:48. Verse 1 repeats at 1:38 and verse 2 at 2:43, each followed by the chorus ending and opening line.
+# Verse 2 keeps the chords from the Tamil chart above. All four readings differed, including possible false matches at 0:11 and 3:30.
 
 {start_of_chorus}
-[F]ಯೇಸುವಿನಂತ ಸುಂದರನು [Bb]ಯಾರನ್ನೂ [F]ಭೂಮಿಯಲ್ಲಿ [F]ಈ ವರೆಗೆ ಕಂಡಿದ್ದಿಲ್ಲ [C]ಕಾಣುವುದೂ [F]ಇಲ್ಲ
-[F]ಪೂರ್ಣ ಸೌಂದರ್ಯ[Am]ನು ಭೂಮಿ[Dm]ಲಿ ನನ್ನ [F]ಬಾಳಲ್ಲಿ ನೀನೆ ಸಾಕು ಬೇರೆ ಬೇಡ [Bb]ನನ್ನ ಪ್ರಿಯ [F]ಯೇಸುವೆ
-[F]ಮಣ್ಣಿಗಾಗಿ ಮಾಣಿಕ್ಯವ [C]ನಾನು [F]ತೊರೆಯೆ
+[Dm]ಯೇಸುವಿನಂತ ಸುಂದರನು ಯಾರನ್ನೂ ಭೂಮಿಯಲ್ಲಿ ಈ ವರೆಗೆ ಕಂಡಿದ್ದಿಲ್ಲ ಕಾಣುವುದೂ ಇಲ್ಲ
+[Am]ಪೂರ್ಣ ಸೌಂ[Dm]ದರ್ಯನು ಭೂಮಿಲಿ ನನ್ನ ಬಾಳಲ್ಲಿ ನೀನೆ ಸಾಕು ಬೇರೆ ಬೇಡ ನನ್ನ ಪ್ರಿಯ ಯೇಸುವೆ
+[Dm]ಮಣ್ಣಿಗಾಗಿ ಮಾಣಿಕ್ಯವ ನಾನು ತೊರೆಯೆ
 {end_of_chorus}
 
 {start_of_verse}
-[F]ಸಂಪೂರ್ಣ ಸುಂದರನು [Bb]ನನ್ನ [F]ಬಿಡಿಸಿಕೊಂಡನು [F]ಸಂಪೂರ್ಣವಾಗಿ ನನ್ನ [C]ನಿನಗೆ [F]ಒಪ್ಪಿಸುವೆ
+[Dm]ಸಂಪೂರ್ಣ ಸುಂದರನು ನನ್ನ ಬಿಡಿಸಿಕೊಂಡನು ಸಂಪೂರ್ಣವಾಗಿ ನನ್ನ ನಿನಗೆ ಒಪ್ಪಿಸುವೆ
 {end_of_verse}
 {chorus: ಪೂರ್ಣ}
 

@@ -4,33 +4,35 @@
 {key: Fm}
 {capo: 1}
 # Em shapes at fret 1 sound in Fm.
-# Arrangement: Adapted chord chart
-# Chord source: https://www.songsofpraise.in/song.php?title=anbu-kooruvaen
-# Tamil Anbu Kooruvaen, chart displayed in F minor. The Ebenezer, El Roi and Jehovah Rapha stanzas match; Kannada placement is approximate.
-# The two Aaradhane phrases alternate in the published chart. Play the expanded line twice to preserve the four repeats in the sheet. The Kannada recording is also in F minor: https://chordu.com/chords-tabs--preethisuve-innu-hechagi-lyrical-version-kannada-christian-song-fatherberchamens-id_5M37pKZzQpg
+# Arrangement: Recording-based arrangement · approximate changes
+# Chord source: https://www.youtube.com/watch?v=5M37pKZzQpg
+# Chord Helper placed the chords from Word To World Ministries' Kannada recording. Draft until played along.
+# Matched order: opening chorus, Ebenezer, El Roi, Jehovah Rapha, then the opening chorus again. Each verse returns to Aaradhane.
+# The opening line split two against two. Aaradhane had no majority (2 of 6), so it keeps the earlier chart. The verse 1 copy of Poorna keeps the chart too: the match at 2:03 went to the identical chorus line.
+# The first El Roi line split one against one. All other placed verse lines rest on one hearing.
 
 {start_of_chorus}
-[Fm]ಪ್ರೀತಿಸುವೆ [Bbm]ಇನ್ನೂ ಹೆಚ್ಚಾಗಿ [Eb]ಆರಾಧಿಪೆ ಇನ್ನೂ [Fm]ದಾಹದಿ
-[Fm]ಪೂರ್ಣ [Bbm]ಮನದಿಂದ [Eb]ಆರಾಧಿಪೆ [Fm]ಪೂರ್ಣ [Bbm]ಬಲದಿಂದ [Eb]ಪ್ರೀತಿಸುವೆ
+[Fm]ಪ್ರೀತಿಸುವೆ [Db]ಇನ್ನೂ ಹೆಚ್ಚಾಗಿ [Fm]ಆರಾಧಿಪೆ ಇನ್ನೂ ದಾಹದಿ
+[Fm]ಪೂರ್ಣ ಮನ[Bbm]ದಿಂದ [Eb]ಆರಾಧಿಪೆ [Fm]ಪೂರ್ಣ ಬಲ[Bbm]ದಿಂದ [Eb]ಪ್ರೀತಿಸುವೆ
 [Ab]ಆರಾಧನೆ [Cm]ಆರಾಧ[Fm]ನೆ [Db]ಆರಾಧನೆ [Eb]ಆರಾಧ[Fm]ನೆ (2)
 {end_of_chorus}
 
 {start_of_verse}
-[Fm]ಎಬಿನೇಝರೇ [Ab]ಎಬಿನೇಝರೇ [Eb]ಇದುವರೆ[Cm]ಗೂ [Db]ಸಹಾಯ [Fm]ನೀನೆ
-[Fm]ಇದುವರೆಗೂ [Eb]ಸಹಾಯ [Cm]ನೀನೆ [Fm]ನಿನ್ನ
+[Fm]ಎಬಿನೇಝರೇ [Ab]ಎಬಿನೇಝರೇ ಇದುವರೆಗೂ [Cm]ಸಹಾಯ ನೀ[Fm]ನೆ
+[Fm]ಇದುವರೆಗೂ ಸಹಾಯ ನೀನೆ ನಿನ್ನ
 [Fm]ಪೂರ್ಣ [Bbm]ಮನದಿಂದ [Eb]ಆರಾಧಿಪೆ [Fm]ಪೂರ್ಣ [Bbm]ಬಲದಿಂದ [Eb]ಪ್ರೀತಿಸುವೆ
 {end_of_verse}
 {chorus: ಆರಾಧನೆ}
 
 {start_of_verse}
-[Fm]ಎಲ್ರೋಹಿ [Ab]ಎಲ್ರೋಹಿ [Eb]ನನ್ನ [Cm]ಕಾಣುವೆ [Db]ಸ್ತೋತ್ರ [Fm]ಅಯ್ಯಾ
-[Fm]ನನ್ನ [Eb]ಕಾಣುವೆ [Cm]ಸ್ತೋತ್ರ [Fm]ಅಯ್ಯಾ ನಿನ್ನ
-[Fm]ಪೂರ್ಣ [Bbm]ಮನದಿಂದ [Eb]ಆರಾಧಿಪೆ [Fm]ಪೂರ್ಣ [Bbm]ಬಲದಿಂದ [Eb]ಪ್ರೀತಿಸುವೆ
+[Fm]ಎಲ್ರೋಹಿ [Ab]ಎಲ್ರೋಹಿ [Eb]ನನ್ನ ಕಾಣು[Ab]ವೆ [Cm]ಸ್ತೋತ್ರ ಅ[Fm]ಯ್ಯಾ
+[Fm]ನನ್ನ ಕಾಣುವೆ [Eb]ಸ್ತೋತ್ರ ಅ[Fm]ಯ್ಯಾ ನಿನ್ನ
+[Fm]ಪೂರ್ಣ ಮನ[Bbm]ದಿಂದ [Eb]ಆರಾಧಿಪೆ [Fm]ಪೂರ್ಣ ಬಲ[Bbm]ದಿಂದ [Eb]ಪ್ರೀತಿಸುವೆ
 {end_of_verse}
 {chorus: ಆರಾಧನೆ}
 
 {start_of_verse}
-[Fm]ಯೆಹೋವ ರಾಫ [Ab]ಯೆಹೋವ ರಾಫ [Eb]ಆರೋಗ್ಯ [Cm]ನೀಡಿರುವೆ [Db]ಆರೋಗ್ಯ [Fm]ನೀಡಿರುವೆ
-ನಿನ್ನ [Fm]ಪೂರ್ಣ [Bbm]ಮನದಿಂದ [Eb]ಆರಾಧಿಪೆ [Fm]ಪೂರ್ಣ [Bbm]ಬಲದಿಂದ [Eb]ಪ್ರೀತಿಸುವೆ
+[Fm]ಯೆಹೋವ ರಾಫ ಯೆಹೋವ ರಾ[Ab]ಫ ಆರೋಗ್ಯ ನೀಡಿರು[Fm]ವೆ ಆರೋಗ್ಯ ನೀಡಿರುವೆ
+[Fm]ನಿನ್ನ ಪೂರ್ಣ ಮನ[Bbm]ದಿಂದ [Eb]ಆರಾಧಿಪೆ [Fm]ಪೂರ್ಣ ಬಲ[Bbm]ದಿಂದ [Eb]ಪ್ರೀತಿಸುವೆ
 {end_of_verse}
 {chorus: ಆರಾಧನೆ}

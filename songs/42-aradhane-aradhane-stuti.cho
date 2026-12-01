@@ -1,19 +1,22 @@
 {title: ಆರಾಧನೆ ಆರಾಧನೆ ಸ್ತುತಿ ಆರಾಧನೆ ಆರಾಧನೆ}
 {meta: csi 6 29}
 # Lyric comparison: https://github.com/RajuShetty/Kannada-Christian-songs/blob/master/Aradhane-aradhane-stuti.html
-{key: G}
-# Arrangement: Adapted chord chart
-# Chord source: https://www.christianslavetamil.in/lyrics/aaradhanai-aaradhanai-thudhi/
-# Tamil version of the same tune. Kannada phrasing is approximate. CSI 29 repeats this song.
+{key: Em}
+# Arrangement: Recording-based arrangement · approximate changes
+# Chord source: https://www.youtube.com/watch?v=FChGjdG0Q0M
+# Chord Helper placed the chords from PRARTHANE TV's Kannada recording. Draft until played along. CSI 29 repeats this song.
+# Placement used 1:00–4:33 of the program. The refrain returns between verse pairs, which occur in printed order.
+# The opening refrain had seven different readings and retains its earlier G-major Tamil chart: https://www.christianslavetamil.in/lyrics/aaradhanai-aaradhanai-thudhi/
+# Udayadalloo and Devaratmane rest on one hearing. The repeats of Jeevabaliye, Meghastambhave and Paratparane disagree. On Yehuda the changes vary by up to three syllables.
 
 [G]ಆರಾಧನೆ [G7]ಆರಾಧನೆ ಸ್ತುತಿ [C]ಆರಾಧನೆ [D7]ಆರಾಧನೆ
-[G]ಉದಯದಲ್ಲೂ [G7]ಸಂಜೆಯಲ್ಲೂ [C]ಆರಾಧನೆ ಅಪ್ಪಾ [D7]ನಿನಗೆ
+[Em]ಉದಯದಲ್ಲೂ ಸಂಜೆಯಲ್ಲೂ ಆರಾಧನೆ ಅಪ್ಪಾ ನಿನಗೆ
 
-[G]ದೇವರಾತ್ಮನೇ ನಿನಗೆ [G7]ಆರಾಧನೆ [C]ದೇವ ಮಗನೇ ನಿನಗೆ [D7]ಆರಾಧನೆ
-[G]ಅಪ್ಪಾ ತಂದೆಯೇ ನಿನಗೆ [G7]ಆರಾಧನೆ [C]ದೇವಾದಿದೇವನೇ ನಿನಗೆ [D7]ಆರಾಧನೆ
+[Em]ದೇವರಾತ್ಮನೇ ನಿನ[Bm]ಗೆ [G]ಆ[Em]ರಾಧ[Bm]ನೆ [G]ದೇವ ಮಗನೇ ನಿನಗೆ [Em]ಆರಾಧನೆ
+[Em]ಅಪ್ಪಾ ತಂದೆಯೇ ನಿನಗೆ [Bm]ಆರಾಧನೆ [G]ದೇವಾದಿದೇವನೇ ನಿನ[Em]ಗೆ ಆರಾಧನೆ
 
-[G]ಜೀವಬಲಿಯೇ ನಿನಗೆ [G7]ಆರಾಧನೆ [C]ಜೀವ ಜಲವೇ ನಿನಗೆ [D7]ಆರಾಧನೆ
-[G]ಮೇಘಸ್ತಂಭವೇ ನಿನಗೆ [G7]ಆರಾಧನೆ [C]ಮೆಸ್ಸಿಯನೇ ನಿನಗೆ [D7]ಆರಾಧನೆ
+[Em]ಜೀವಬಲಿಯೇ ನಿನಗೆ ಆರಾಧನೆ ಜೀವ ಜಲವೇ ನಿನಗೆ ಆರಾಧನೆ
+[G]ಮೇಘಸ್ತಂಭವೇ ನಿನಗೆ [Em]ಆರಾಧನೆ [Bm]ಮೆಸ್ಸಿಯನೇ ನಿನಗೆ ಆರಾಧನೆ
 
-[G]ಪರಾತ್ಪರನೇ ನಿನಗೆ [G7]ಆರಾಧನೆ [C]ಸರ್ವ ಶಕ್ತನೇ ನಿನಗೆ [D7]ಆರಾಧನೆ
-[G]ಯೆಹೂದ ಸಿಂಹವೇ [G7]ಆರಾಧನೆ [C]ಪರಲೋಕ ನಿವಾಸಿಯೇ [D7]ಆರಾಧನೆ
+[Em]ಪರಾತ್ಪರನೇ ನಿನಗೆ ಆರಾಧನೆ ಸರ್ವ ಶಕ್ತನೇ ನಿನಗೆ ಆರಾಧನೆ
+[Em]ಯೆಹೂದ ಸಿಂಹವೇ ಆರಾಧನೆ [Am]ಪರಲೋಕ ನಿ[Bm]ವಾಸಿಯೇ ಆರಾಧ[Em]ನೆ
