@@ -6,17 +6,18 @@
 {capo: 2}
 # Em shapes at fret 2 sound in F#m.
 # Chord source: https://www.youtube.com/watch?v=lmzsYcXrNfs
-# The first chorus line and the Shamma phrase were checked around 0:49 and 2:01.
-# Chord comparison: https://chordu.com/chords-tabs-ಆಕಾಶದಲ್ಲಿ-ಭೂಮಿಯಲ್ಲಿ-ಇರುವವರು-akashadalli-bhoomiyali-heruvavau-kannada-christian-worship-song-id_lmzsYcXrNfs
+# Chord Helper placed the chords from this recording. The book is in F#m; for the recording in Fm, play the same Em shapes with capo 1. The recording measures about 27 cents flat.
+# Matched order: opening chorus, opening line twice, first two lines of verse 1 twice, opening line twice, then Hallelujah. The two Hallelujah placements differ.
+# Draft for play-along. The Hallelujah at each verse end and verses 2 and 3 retain the earlier estimates.
 
 {start_of_chorus}
-[F#m]ಆಕಾಶದಲ್ಲಿ ಭೂಮಿಯಲ್ಲಿ [E]ಇರುವವರು ನೀವೆ ನನ್ನಲ್ಲಿ ನನ್ನ ಬಾಳಲಿ ಇರುವವರೂ [F#m]ನೀವೆ
-[F#m]ಹಾಲೇಲೂಯಾ [E]ಹಲ್ಲೆಲೂಯ ॥3॥ [D]ನನ್ನ [F#m]ಯೇಸುರಾಜ (ಆಕಾಶದಲ್ಲಿ)
+[F#m]ಆಕಾಶದಲ್ಲಿ ಭೂಮಿಯಲ್ಲಿ [D]ಇರುವವರು ನೀ[E]ವೆ ನನ್ನಲ್ಲಿ ನನ್ನ ಬಾಳಲಿ ಇರುವವರೂ ನೀ[F#m]ವೆ
+[F#m]ಹಾಲೇ[E]ಲೂಯಾ ಹಲ್ಲೆಲೂ[D]ಯ ॥3॥ ನನ್ನ ಯೇಸುರಾ[F#m]ಜ (ಆಕಾ[E]ಶದಲ್ಲಿ)
 {end_of_chorus}
 
 {start_of_verse}
-[F#m]ನನ್ನ ಜೊತೆಯಲ್ಲಿ [E]ಇರುವವರು ಯೆಹೋವ [A]ಶಮ್ಮಾ ದೇವರು
-[Bm]ಅವರೇ ಜೀವದ ಕೋಟೆಯು [E]ಯಾವ ಭಯವೂ [F#m]ನನಗಿಲ್ಲ
+[F#m]ನನ್ನ ಜೊತೆಯಲ್ಲಿ ಇರುವವರು ಯೆ[A]ಹೋವ ಶಮ್ಮಾ [Bm]ದೇವರು
+[E]ಅವರೇ ಜೀವದ ಕೋಟೆಯು [Bm]ಯಾವ ಭಯವೂ [F#m]ನನಗಿಲ್ಲ
 [F#m]ಹಾಲೇಲೂಯಾ [E]ಹಲ್ಲೆಲೂಯ ॥3॥ [D]ನನ್ನ [F#m]ಯೇಸುರಾಜ
 {end_of_verse}
 {chorus: ಆಕಾಶದಲ್ಲಿ}

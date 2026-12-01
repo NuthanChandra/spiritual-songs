@@ -4,27 +4,29 @@
 # Arrangement: Tentative key and chords from recording
 {key: Em}
 # Chord source: https://www.youtube.com/watch?v=Isn-tkwTfD8
-# The concert captions identify the second chorus line at 0:28–0:40. C enters on naduve at 0:32. The key and the E major/minor changes elsewhere remain tentative.
+# Chord Helper draft from the concert recording. The opening line uses the 5:30 reprise; no chord was detected under its 0:16 opening.
+# The recording opens with chorus lines 1–3, then verses 1, 2 and 3 in order with parts of the chorus returning. Verse 2 uses the 2:55 pass; the 2:21 match is uncertain.
+# The Hallelujah line kept its earlier chords because the aligner could not locate it.
 
 {start_of_chorus}
-[Em]ಸ್ತೋತ್ರ ಸಿಂಹಾಸನರೂಢನೇ [D]ಮಹಿಮೆಯಲ್ಲಿರುವಾತನೇ
-[Em]ಏಳು ದೀಪ ಸ್ತಂಭಗಳ [C]ನಡುವೆ [D]ಸಂಚರಿಸುವಾತ[Em]ನೇ
-[G]ರಾಜ್ಯವು ಬಲ [D]ಮಹಿಮೆಯು ನಿನ್ನವೇ [Em]ಯೇಸುವೇ
-[C]ಸ್ತೋತ್ರಕ್ಕೆ ಘನಮಾನಕ್ಕೆ [D]ನೀ ಮಾತ್ರ [Em]ಯೋಗ್ಯನೇ
+[Em]ಸ್ತೋತ್ರ ಸಿಂ[C]ಹಾಸನ[D]ರೂಢ[Em]ನೇ ಮಹಿಮೆಯಲ್ಲಿರುವಾತನೇ
+ಏಳು [Em]ದೀಪ ಸ್ತಂಭಗಳ [C]ನಡು[G]ವೆ ಸಂ[D]ಚರಿಸುವಾತ[Em]ನೇ
+[G]ರಾಜ್ಯವು ಬಲ [E]ಮಹಿಮೆಯು [Am]ನಿನ್ನವೇ ಯೇಸು[D]ವೇ
+[Em]ಸ್ತೋತ್ರಕ್ಕೆ ಘನಮಾನಕ್ಕೆ [Am]ನೀ ಮಾತ್ರ ಯೋಗ್ಯ[D]ನೇ
 [D]ಹಲ್ಲೆಲೂಯ.......... [Em]ಹಲ್ಲೆಲೂಯ........
 {end_of_chorus}
 
 {start_of_verse}
-[Em]ಆದಿಯು ಅಂತ್ಯವು [D]ನೀನೇ ನಿತ್ಯ [Em]ನಿರಂತರನೇ ಅಲ್ಫಾ [G]ಒಮೇಗಾ ದೇವರು [Em]ಅತಿಪರಿಶುದ್ಧನೇ
+[Em]ಆದಿಯು ಅಂತ್ಯವು [G]ನೀನೇ [D]ನಿತ್ಯ ನಿರಂತರ[Em]ನೇ ಅಲ್ಫಾ ಒಮೇಗಾ [C]ದೇವರು [D]ಅತಿಪರಿಶುದ್ಧನೇ
 {end_of_verse}
 {chorus: ಹಲ್ಲೆಲೂಯ}
 
 {start_of_verse}
-[Em]ಯಜ್ಞದ ಕುರಿಯಾದಾತನೇ [D]ಶ್ರೇಷ್ಠ ನ್ಯಾಯಾಧಿಪತಿಯೇ [Em]ನಿನ್ನನ್ನು ನಂಬುವವರಿಗೆ [G]ಜಯಮಾಲೆ [Em]ಕೊಡುವಾತನೇ
+[Em]ಯಜ್ಞದ ಕುರಿಯಾ[C]ದಾತ[G]ನೇ [D]ಶ್ರೇಷ್ಠ ನ್ಯಾಯಾಧಿ[Em]ಪತಿಯೇ ನಿನ್ನನ್ನು ನಂಬು[C]ವವರಿ[G]ಗೆ [D]ಜಯಮಾಲೆ ಕೊಡುವಾತ[Em]ನೇ
 {end_of_verse}
 {chorus: ಹಲ್ಲೆಲೂಯ}
 
 {start_of_verse}
-[Em]ತುತ್ತೂರಿಯ ಶಬ್ದದೊಡನೆ [D]ಮೇಘಗಳೊಂದಿಗೆ ಅತಿ [Em]ಪ್ರಭಾವದೊಡನೆ [G]ಬೇಗನೆ [Em]ಬರುವಾತನೇ
+[Em]ತುತ್ತೂರಿಯ ಶಬ್ದ[C]ದೊಡ[G]ನೆ [D]ಮೇಘಗಳೊಂದಿ[Em]ಗೆ ಅತಿ ಪ್ರಭಾವ[C]ದೊಡ[G]ನೆ [D]ಬೇಗನೆ ಬರುವಾತ[Em]ನೇ
 {end_of_verse}
 {chorus: ಹಲ್ಲೆಲೂಯ}

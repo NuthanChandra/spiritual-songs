@@ -6,28 +6,30 @@
 {capo: 4}
 # G shapes at fret 4 sound in B.
 # Chord source: https://www.youtube.com/watch?v=lpk8XNUS8_g
-# The first line changes to E and C#m at 0:36 and 0:38. The first lines of verses 2 and 3 return through E and F# to B.
+# Chords from Chord Helper on this recording, put on the syllables by its place command. A draft until played along with the recording.
+# Order in the recording: chorus (lines 1 2 3 2 3 1 2 3), verse 1, chorus, verse 2, chorus, verse 3, chorus twice.
+# Each verse sings its first line twice.
 
 {start_of_chorus}
-[B]ಸ್ತುತಿಸಿ ಯೆಹೋ[E]ವನ ಹಾಡಿ[C#m]ರಿ ಕೀರ್ತನೆ[F#]ಯ
-[G#m]ನಿತ್ಯ ಕಾಲದೊಳ್ ಆತ[E]ಗೆ
-ಹಲ್ಲೇ[D#m]ಲೂಯ ಹಾಡು[F#]ವೆ[B]ವು
+[B]ಸ್ತುತಿಸಿ ಯೆಹೋವ[E]ನ ಹಾಡಿ[C#m]ರಿ ಕೀರ್ತನೆ[F#]ಯ
+[F#]ನಿತ್ಯ [G#m]ಕಾಲದೊಳ್ ಆತ[E]ಗೆ
+[E]ಹಲ್ಲೇ[D#m]ಲೂಯ [F#]ಹಾಡುವೆ[B]ವು
 {end_of_chorus}
 
 {start_of_verse}
-[B]ಕರ್ತ ನಮ್ಮನ್ನು [E]ದೃಢಪಡಿಸು [C#m]ನಿನ್ನ ನೀತಿಯ [F#]ಮಾರ್ಗದೊಳು
-[G#m]ದೇವ ನಿನ್ನ [E]ಮಕ್ಕಳಲ್ಲಿ ವಾಸಮಾಡು ನಿತ್ಯಕ್ಕೂ [F#]ಮಹಿಮೆ [B]ನಿಂಗಾಗಲಿ
+[B]ಕರ್ತ ನಮ್ಮನ್ನು [C#m]ದೃಢಪಡಿ[E]ಸು [F#]ನಿನ್ನ ನೀತಿಯ ಮಾರ್ಗದೊ[B]ಳು
+[B]ದೇವ ನಿನ್ನ [E]ಮಕ್ಕಳಲ್ಲಿ [C#m]ವಾಸಮಾಡು [F#]ನಿತ್ಯಕ್ಕೂ ಮಹಿಮೆ ನಿಂಗಾಗ[B]ಲಿ
 {end_of_verse}
 {chorus: ಸ್ತುತಿಸಿ}
 
 {start_of_verse}
-[B]ದೇವಾಧಿ ದೇವಾ [E]ನಿನ್ನಾತ್ಮ ಕೊಟ್ಟು [F#]ನಮ್ಮ ನಂಬಿಕೆ [B]ಹೆಚ್ಚಿಸು
-[G#m]ಐಕ್ಯದಿ ನಮ್ಮೆಲ್ಲರನ್ನು [E]ನಿನ್ನ ಹತ್ರ ಸೇರಿಸು [F#]ಸ್ತುತಿಯು [B]ನಿಂಗಾಗಲಿ
+[B]ದೇವಾಧಿ ದೇವಾ [C#m]ನಿನ್ನಾತ್ಮ [E]ಕೊಟ್ಟು [F#]ನಮ್ಮ ನಂಬಿಕೆ ಹೆಚ್ಚಿ[B]ಸು
+[B]ಐಕ್ಯದಿ ನ[E]ಮ್ಮೆಲ್ಲರನ್ನು [C#m]ನಿನ್ನ ಹತ್ರ [F#]ಸೇರಿಸು ಸ್ತುತಿಯು ನಿಂಗಾಗ[B]ಲಿ
 {end_of_verse}
 {chorus: ಸ್ತುತಿಸಿ}
 
 {start_of_verse}
-[B]ಪರಿಶುದ್ಧ ಆತ್ಮ [E]ನಮ್ಮೊಂದಿಗಿದ್ದು ನ[F#]ಮ್ಮ ಭಕ್ತಿಯ ಹೆಚ್ಚಿ[B]ಸು
-[G#m]ನಮ್ಮ ಜೀವಿತದಲ್ಲಿ [E]ಜ್ಞಾನ ದಯಪಾಲಿಸು [F#]ಸ್ತೋತ್ರ [B]ನಿಂಗಾಗಲಿ
+[B]ಪರಿಶುದ್ಧ ಆತ್ಮ [C#m]ನಮ್ಮೊಂದಿ[E]ಗಿದ್ದು [F#]ನಮ್ಮ ಭಕ್ತಿಯ ಹೆಚ್ಚಿ[B]ಸು
+[B]ನಮ್ಮ ಜೀವಿ[E]ತದಲ್ಲಿ [C#m]ಜ್ಞಾನ ದಯ[F#]ಪಾಲಿಸು ಸ್ತೋ[B]ತ್ರ ನಿಂ[F#]ಗಾಗ[B]ಲಿ
 {end_of_verse}
 {chorus: ಸ್ತುತಿಸಿ}

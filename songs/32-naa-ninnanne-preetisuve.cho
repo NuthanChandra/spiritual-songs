@@ -4,15 +4,16 @@
 {key: Dm}
 {capo: 5}
 # Am shapes at fret 5 sound in Dm.
-# Arrangement: Adapted chord chart
-# Chord source: https://praisewithchordschords.blogspot.com/2020/05/na-ninnane-preethisuve-lyrics-with.html
-# Adapted from Fredric Samuel’s Kannada chart. CSI condenses the refrain and prints the later verses as substitution cues.
-# The chart puts the Dm to A cadence on the final held naa. The sheet condenses the preceding repeats.
+# Arrangement: Recording-based arrangement · approximate changes
+# Chord source: https://www.youtube.com/watch?v=_0zHBQfao5Y
+# Chord Helper play-along draft. The three refrain lines recur throughout; the Aaradhisuve cue matched at 0:46 and 7:10.
+# The opening keeps the chart placement (no majority). On Ninna maargadol, ten of eleven passes share the main changes, including A back to Dm. The passing chord at the end of nadeyuve varies and is omitted here.
+# Sevisuve and Stutisuve retain the earlier chart chords. Their short printed cues were not matched.
 
 {start_of_chorus}
 [Dm]ನಾ ನಿನ್ನನ್ನೇ [C]ಪ್ರೀತಿಸುವೆ [Dm]ನಾ ನಿನ್ನನ್ನೇ [C]ಪ್ರೀತಿಸುವೆ
-ಹಿಂತಿರುಗೆನು [Dm]ನಾ[A] [Gm]ನಿನ್ ಸನ್ನಿಧಿಯೊಳ್ ಸೇರಿ [C]ನಾನು
-[Dm]ನಿನ್ನ [F]ಮಾರ್ಗದೊಳ್ [Bb]ನಡೆಯುವೆ [F]ಕಷ್ಟ [Gm]ದುಃಖ [C]ಬಂದರೂ ಹಿಂತಿರುಗೆನು [Dm]ನಾ[A]
+[C]ಹಿಂತಿರುಗೆನು [A]ನಾ [Dm]ನಿನ್ ಸನ್ನಿಧಿಯೊಳ್ [Gm]ಸೇರಿ ನಾನು
+[Gm]ನಿನ್ನ [C]ಮಾರ್ಗದೊಳ್ [F]ನಡೆಯುವೆ [Dm]ಕ[F]ಷ್ಟ ದುಃಖ [C]ಬಂದರೂ ಹಿಂ[A]ತಿರುಗೆನು [Dm]ನಾ
 {end_of_chorus}
 
 {start_of_verse}
